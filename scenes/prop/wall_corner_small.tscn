@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ulccxs7rnmre"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_qb2wq"]
+[ext_resource type="PackedScene" uid="uid://dgvbd8rltwq5d" path="res://models/prop/wall_corner_small.gltf" id="2_h2b0d"]
+
+[node name="WallCornerSmall" type="Node3D" unique_id=55219740]
+script = ExtResource("1_qb2wq")
+
+[node name="wall_corner_small2" type="Node3D" parent="." unique_id=1091730449 instance=ExtResource("2_h2b0d")]

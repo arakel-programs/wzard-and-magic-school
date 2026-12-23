@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bjrt5aciedtyd"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_jljia"]
+[ext_resource type="PackedScene" uid="uid://ss7krhatg8v8" path="res://models/prop/banner_white.gltf" id="2_xomhg"]
+
+[node name="BannerWhite" type="Node3D" unique_id=347698670]
+script = ExtResource("1_jljia")
+collision = 2
+
+[node name="banner_white2" type="Node3D" parent="." unique_id=648115361 instance=ExtResource("2_xomhg")]

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://21qblq257fc1"]
+
+[ext_resource type="Script" uid="uid://cyw77dquoq7w7" path="res://scripts/boss.gd" id="1_neq0i"]
+[ext_resource type="PackedScene" uid="uid://cydqakpeurx8b" path="res://scenes/boss_orb.tscn" id="2_jncid"]
+[ext_resource type="PackedScene" uid="uid://bsj8b3e1a6cu7" path="res://scenes/skeleton_mage.tscn" id="3_jncid"]
+[ext_resource type="Script" uid="uid://dvo5gd40cn0lc" path="res://scripts/character_animetor.gd" id="4_qnbj4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qnbj4"]
+radius = 1.0
+height = 3.0
+
+[node name="Boss" type="CharacterBody3D" unique_id=862686968]
+script = ExtResource("1_neq0i")
+orb_scene = ExtResource("2_jncid")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1354900517]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("CapsuleShape3D_qnbj4")
+
+[node name="Model" type="Node3D" parent="." unique_id=599506635]
+
+[node name="Skeleton_Mage" parent="Model" unique_id=1036904297 instance=ExtResource("3_jncid")]
+transform = Transform3D(-1.15, 0, -1.0053619e-07, 0, 1.15, 0, 1.0053619e-07, 0, -1.15, 0, 0, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=185237306]
+path_return_max_radius = 1.0
+
+[node name="Animator" type="Node" parent="." unique_id=1412618692]
+script = ExtResource("4_qnbj4")
+idle_anim = "Skeletons_Idle"
+walk_anim = "Skeletons_Walking"
+run_anim = "Running_A"
+jump_anim = "Jump_Full_Short"
+cast_anim = "Ranged_Magic_Summon"
+hurt_anim = "Hit_B"
+death_anim = "Skeletons_Death"
+cast_lock = 0.35
+attack_anim = "Melee_2H_Attack_Slice"
+engaged_anim = "Skeletons_Taunt"

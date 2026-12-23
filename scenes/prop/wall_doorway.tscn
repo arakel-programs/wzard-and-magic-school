@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cf6h8t0k3ncgw"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_5qk7d"]
+[ext_resource type="PackedScene" uid="uid://dfjmuf4oxg0vd" path="res://models/prop/wall_doorway.gltf" id="2_cgheb"]
+
+[node name="WallDoorway" type="Node3D" unique_id=22824805]
+script = ExtResource("1_5qk7d")
+
+[node name="wall_doorway2" type="Node3D" parent="." unique_id=1976953347 instance=ExtResource("2_cgheb")]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://drq1kwnmhx3pp"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_6xm1c"]
+[ext_resource type="PackedScene" uid="uid://dg3c7sifmky47" path="res://models/prop/floor_dirt_small_D.gltf" id="2_r48yl"]
+
+[node name="FloorDirtSmallD" type="Node3D" unique_id=97868725]
+script = ExtResource("1_6xm1c")
+
+[node name="floor_dirt_small_D2" type="Node3D" parent="." unique_id=1768074725 instance=ExtResource("2_r48yl")]

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://divugdvipnhpn"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_yftnw"]
+[ext_resource type="PackedScene" uid="uid://dve7fw5f4m03f" path="res://models/prop/candle_melted.gltf" id="2_gm8fc"]
+
+[node name="CandleMelted" type="Node3D" unique_id=1154446997]
+script = ExtResource("1_yftnw")
+collision = 2
+
+[node name="candle_melted2" type="Node3D" parent="." unique_id=248291518 instance=ExtResource("2_gm8fc")]

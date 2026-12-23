@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://7y75c3lt2irl"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_mufoq"]
+[ext_resource type="PackedScene" uid="uid://byhgy1336g37k" path="res://models/prop/shelf_large.gltf" id="2_s1q85"]
+
+[node name="ShelfLarge" type="Node3D" unique_id=1579423070]
+script = ExtResource("1_mufoq")
+
+[node name="shelf_large2" type="Node3D" parent="." unique_id=663498466 instance=ExtResource("2_s1q85")]

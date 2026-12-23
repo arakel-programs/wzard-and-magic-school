@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b8wwlv8c2viri"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_dhaai"]
+[ext_resource type="PackedScene" uid="uid://b33cvfbgtx22y" path="res://models/prop/barrel_large.gltf" id="2_cjpo4"]
+
+[node name="BarrelLarge" type="Node3D" unique_id=307003651]
+script = ExtResource("1_dhaai")
+
+[node name="barrel_large2" type="Node3D" parent="." unique_id=910154434 instance=ExtResource("2_cjpo4")]

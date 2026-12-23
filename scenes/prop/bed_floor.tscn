@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bwfpndbkx5kaw"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_sq3gj"]
+[ext_resource type="PackedScene" uid="uid://cb3ms75k7hffb" path="res://models/prop/bed_floor.gltf" id="2_jq3oi"]
+
+[node name="BedFloor" type="Node3D" unique_id=140661088]
+script = ExtResource("1_sq3gj")
+
+[node name="bed_floor2" type="Node3D" parent="." unique_id=984173324 instance=ExtResource("2_jq3oi")]

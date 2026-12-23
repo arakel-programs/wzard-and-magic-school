@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c88a0svnq4a50"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_symps"]
+[ext_resource type="PackedScene" uid="uid://rfnp2jy0ky7a" path="res://models/prop/stairs_wood_decorated.gltf" id="2_nm8c6"]
+
+[node name="StairsWoodDecorated" type="Node3D" unique_id=190345452]
+script = ExtResource("1_symps")
+collision = 1
+
+[node name="stairs_wood_decorated2" type="Node3D" parent="." unique_id=141890973 instance=ExtResource("2_nm8c6")]

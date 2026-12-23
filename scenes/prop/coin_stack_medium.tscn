@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bgh1my07mmhys"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_nk5bp"]
+[ext_resource type="PackedScene" uid="uid://c22g74tf4jtj2" path="res://models/prop/coin_stack_medium.gltf" id="2_v87ps"]
+
+[node name="CoinStackMedium" type="Node3D" unique_id=2032011770]
+script = ExtResource("1_nk5bp")
+
+[node name="coin_stack_medium2" type="Node3D" parent="." unique_id=213715134 instance=ExtResource("2_v87ps")]

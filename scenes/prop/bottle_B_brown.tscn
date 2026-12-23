@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://blp0sqhkbnjpf"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_kqr1h"]
+[ext_resource type="PackedScene" uid="uid://caujket5hkudb" path="res://models/prop/bottle_B_brown.gltf" id="2_k1sra"]
+
+[node name="BottleBBrown" type="Node3D" unique_id=694420916]
+script = ExtResource("1_kqr1h")
+
+[node name="bottle_B_brown2" type="Node3D" parent="." unique_id=77814901 instance=ExtResource("2_k1sra")]

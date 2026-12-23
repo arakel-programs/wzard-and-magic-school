@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cyan8j4phbqk1"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_nml07"]
+[ext_resource type="PackedScene" uid="uid://rr3iqquhhh0w" path="res://models/nature/Grass_1_B_Singlesided_Color1.gltf" id="2_tbx6s"]
+
+[node name="Grass1BSinglesidedColor1" type="Node3D" unique_id=545054569]
+script = ExtResource("1_nml07")
+
+[node name="Grass_1_B_Singlesided_Color12" type="Node3D" parent="." unique_id=1778518322 instance=ExtResource("2_tbx6s")]

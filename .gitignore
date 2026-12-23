@@ -1,0 +1,14 @@
+# Godot cache
+.godot/
+
+# Exported builds
+build/
+export/
+
+# Exported executable files
+*.exe
+*.pck
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bpejdx4r686nc"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_vcntd"]
+[ext_resource type="PackedScene" uid="uid://ctkux56g51xab" path="res://models/prop/table_small.gltf" id="2_lx6hl"]
+
+[node name="TableSmall" type="Node3D" unique_id=1333919209]
+script = ExtResource("1_vcntd")
+
+[node name="table_small2" type="Node3D" parent="." unique_id=615068171 instance=ExtResource("2_lx6hl")]

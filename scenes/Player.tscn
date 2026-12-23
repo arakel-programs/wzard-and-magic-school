@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://clglkn8kpvgur"]
+
+[ext_resource type="Script" uid="uid://cxtxfcs403pwl" path="res://scripts/player.gd" id="1_p0vlq"]
+[ext_resource type="PackedScene" uid="uid://bqvl4d34yi7nk" path="res://scenes/Spell.tscn" id="2_v6fml"]
+[ext_resource type="PackedScene" uid="uid://cjobvlpmelsy7" path="res://scenes/mage.tscn" id="3_mdl7e"]
+[ext_resource type="Script" uid="uid://dvo5gd40cn0lc" path="res://scripts/character_animetor.gd" id="4_mdl7e"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_p0vlq"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_v6fml"]
+radius = 2.0
+
+[node name="Player" type="CharacterBody3D" unique_id=1004796886]
+script = ExtResource("1_p0vlq")
+spells = Array[PackedScene]([ExtResource("2_v6fml")])
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1766001606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_p0vlq")
+
+[node name="Model" type="Node3D" parent="." unique_id=1201181353]
+
+[node name="CastPoint" type="Marker3D" parent="Model" unique_id=1660642222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 1.3, -0.6)
+
+[node name="Mage" parent="Model" unique_id=200747646 instance=ExtResource("3_mdl7e")]
+transform = Transform3D(-0.75, 0, -6.556708e-08, 0, 0.75, 0, 6.556708e-08, 0, -0.75, 0, 0, 0)
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=566767598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=2102354496]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.3, 0)
+spring_length = 4.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=754216869]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+
+[node name="InteractArea" type="Area3D" parent="." unique_id=966450516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea" unique_id=1652654083]
+shape = SubResource("SphereShape3D_v6fml")
+
+[node name="Animator" type="Node" parent="." unique_id=420686609]
+script = ExtResource("4_mdl7e")
+idle_anim = "Idle_A"
+walk_anim = "Walking_A"
+run_anim = "Running_A"
+jump_anim = "Jump_Full_Short"
+cast_anim = "Ranged_Magic_Shoot"
+hurt_anim = "Hit_B"
+death_anim = "Death_A"
+roll_anim = "Dodge_Forward"

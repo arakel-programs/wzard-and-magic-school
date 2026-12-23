@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dvshk37kdhd57"]
+
+[ext_resource type="Script" uid="uid://cpmffpyeml7np" path="res://scripts/main_menu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="Control" unique_id=1487520075]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqorp")
+game_scene = null
+
+[node name="Background" type="ColorRect" parent="." unique_id=1294294027]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.008202022, 0.008202025, 0.008202025, 1)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1626845099]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=31465877]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Center/VBox" unique_id=368935200]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Wizard and Magic School"
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="Center/VBox" unique_id=58437531]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+theme_override_constants/h_separation = 16
+text = "Play"
+
+[node name="QuitButton" type="Button" parent="Center/VBox" unique_id=329908988]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+theme_override_constants/h_separation = 16
+text = "Quit"

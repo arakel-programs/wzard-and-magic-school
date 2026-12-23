@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cpimvj7mjkl68"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_htg08"]
+[ext_resource type="PackedScene" uid="uid://dbcfshes3o50a" path="res://models/prop/wall_window_closed_scaffold.gltf" id="2_r5mao"]
+
+[node name="WallWindowClosedScaffold" type="Node3D" unique_id=1864349984]
+script = ExtResource("1_htg08")
+
+[node name="wall_window_closed_scaffold2" type="Node3D" parent="." unique_id=1689556778 instance=ExtResource("2_r5mao")]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://csi4iwjs7t8i7"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_p05y0"]
+[ext_resource type="PackedScene" uid="uid://cy0iuq5tpdk4d" path="res://models/prop/keyring_hanging.gltf" id="2_6lay4"]
+
+[node name="KeyringHanging" type="Node3D" unique_id=432532046]
+script = ExtResource("1_p05y0")
+
+[node name="keyring_hanging2" type="Node3D" parent="." unique_id=910570920 instance=ExtResource("2_6lay4")]

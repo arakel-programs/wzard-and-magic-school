@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://di4l35yyqmare"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_nx7o0"]
+[ext_resource type="PackedScene" uid="uid://nki0co3qysu7" path="res://models/prop/rubble_large.gltf" id="2_p3ppt"]
+
+[node name="RubbleLarge" type="Node3D" unique_id=1115039659]
+script = ExtResource("1_nx7o0")
+
+[node name="rubble_large2" type="Node3D" parent="." unique_id=1239146390 instance=ExtResource("2_p3ppt")]

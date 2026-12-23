@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cru4wq85brn57"]
+
+[ext_resource type="Script" uid="uid://csmrk85vg82o8" path="res://scripts/spell.gd" id="1_ov3ls"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_liwtx"]
+radius = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_liwtx"]
+albedo_color = Color(0.4, 1, 0.4, 0.73333335)
+
+[sub_resource type="SphereMesh" id="SphereMesh_u8psl"]
+material = SubResource("StandardMaterial3D_liwtx")
+radius = 0.2
+height = 0.4
+
+[node name="Spell" type="Area3D" unique_id=1314548744]
+script = ExtResource("1_ov3ls")
+spell_name = "Thorn"
+speed = 45.0
+lifetime = 5.0
+damage = 6
+cooldown = 0.15
+cast_animation = "Ranged_1H_Shoot"
+effect_color = Color(0.4, 1, 0.4, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=747171838]
+shape = SubResource("SphereShape3D_liwtx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1198384553]
+mesh = SubResource("SphereMesh_u8psl")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ccn6jorx6ix43"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_w6lcj"]
+[ext_resource type="PackedScene" uid="uid://be3qrruy0tauv" path="res://models/prop/wall_corner_scaffold.gltf" id="2_fjxio"]
+
+[node name="WallCornerScaffold" type="Node3D" unique_id=1705737594]
+script = ExtResource("1_w6lcj")
+
+[node name="wall_corner_scaffold2" type="Node3D" parent="." unique_id=1559290078 instance=ExtResource("2_fjxio")]

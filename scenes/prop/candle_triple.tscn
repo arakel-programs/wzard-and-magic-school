@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dx05kk1257nd2"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_utdak"]
+[ext_resource type="PackedScene" uid="uid://beyia04ttirvl" path="res://models/prop/candle_triple.gltf" id="2_47g0b"]
+
+[node name="CandleTriple" type="Node3D" unique_id=1525307402]
+script = ExtResource("1_utdak")
+collision = 2
+
+[node name="candle_triple2" type="Node3D" parent="." unique_id=831186612 instance=ExtResource("2_47g0b")]

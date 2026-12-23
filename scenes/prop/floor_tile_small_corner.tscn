@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dbd4tklcej7y2"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_exqai"]
+[ext_resource type="PackedScene" uid="uid://c8px81jpydbxk" path="res://models/prop/floor_tile_small_corner.gltf" id="2_plc7j"]
+
+[node name="FloorTileSmallCorner" type="Node3D" unique_id=915911506]
+script = ExtResource("1_exqai")
+
+[node name="floor_tile_small_corner2" type="Node3D" parent="." unique_id=619522580 instance=ExtResource("2_plc7j")]

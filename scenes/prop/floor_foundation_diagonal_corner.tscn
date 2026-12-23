@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c25mwx5g4fbmv"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_28ff1"]
+[ext_resource type="PackedScene" uid="uid://dfhhefnjop5p0" path="res://models/prop/floor_foundation_diagonal_corner.gltf" id="2_ekd10"]
+
+[node name="FloorFoundationDiagonalCorner" type="Node3D" unique_id=1378240507]
+script = ExtResource("1_28ff1")
+
+[node name="floor_foundation_diagonal_corner2" type="Node3D" parent="." unique_id=708552096 instance=ExtResource("2_ekd10")]

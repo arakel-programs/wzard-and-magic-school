@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cbyp1arlcunwm"]
+
+[ext_resource type="Script" uid="uid://bt8vrjt31xwc" path="res://scripts/target_dummy.gd" id="1_l43gq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l43gq"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_w5org"]
+
+[node name="TargetDummy" type="StaticBody3D" unique_id=1136622051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+script = ExtResource("1_l43gq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1090773086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_l43gq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1485583502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_w5org")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://rtblkuwslj6j"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_orcaq"]
+[ext_resource type="PackedScene" uid="uid://jai5uobqjijl" path="res://models/prop/floor_tile_large_rocks.gltf" id="2_urmg5"]
+
+[node name="FloorTileLargeRocks" type="Node3D" unique_id=603546556]
+script = ExtResource("1_orcaq")
+
+[node name="floor_tile_large_rocks2" type="Node3D" parent="." unique_id=1035304805 instance=ExtResource("2_urmg5")]

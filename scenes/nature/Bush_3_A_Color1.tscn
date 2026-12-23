@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c61318652f6ok"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_68lgd"]
+[ext_resource type="PackedScene" uid="uid://0s0md8e6iq62" path="res://models/nature/Bush_3_A_Color1.gltf" id="2_idspo"]
+
+[node name="Bush3AColor1" type="Node3D" unique_id=1314118540]
+script = ExtResource("1_68lgd")
+
+[node name="Bush_3_A_Color12" type="Node3D" parent="." unique_id=1195688302 instance=ExtResource("2_idspo")]

@@ -1,0 +1,1563 @@
+[gd_scene format=3 uid="uid://dqnsep5i8s6m7"]
+
+[ext_resource type="PackedScene" uid="uid://clglkn8kpvgur" path="res://scenes/Player.tscn" id="1_elqb8"]
+[ext_resource type="Material" uid="uid://fbroavlypp5b" path="res://materials/stone.tres" id="1_qmy6f"]
+[ext_resource type="PackedScene" uid="uid://cqoo4q0j2c1kp" path="res://scenes/prop/torch.tscn" id="2_mwfav"]
+[ext_resource type="PackedScene" uid="uid://dqci4kuvg0qvm" path="res://scenes/prop/pillar.tscn" id="2_yxlcp"]
+[ext_resource type="Script" uid="uid://htka3xt6375q" path="res://scripts/health_bar.gd" id="3_0bbpv"]
+[ext_resource type="PackedScene" uid="uid://bcon2a2lgsulf" path="res://scenes/prop/barrel.tscn" id="3_3p2gp"]
+[ext_resource type="PackedScene" uid="uid://bd8xwv53vwkk0" path="res://scenes/prop/banner_red.tscn" id="3_ebg2g"]
+[ext_resource type="PackedScene" uid="uid://badrpb8hustev" path="res://scenes/door.tscn" id="3_nxtc6"]
+[ext_resource type="PackedScene" uid="uid://da23ys8wcx0el" path="res://scenes/pickup.tscn" id="4_jlsqs"]
+[ext_resource type="PackedScene" uid="uid://cxqqspuxj7dg8" path="res://scenes/enemy.tscn" id="4_rarhs"]
+[ext_resource type="PackedScene" uid="uid://b6ur2wcu6upjh" path="res://scenes/prop/crates_stacked.tscn" id="5_2ofn6"]
+[ext_resource type="PackedScene" uid="uid://bwh0axhcwuyc1" path="res://scenes/prop/wall_shelves.tscn" id="5_ft6cd"]
+[ext_resource type="Script" uid="uid://g3dndw4tkkyj" path="res://scripts/boss_bar.gd" id="5_lhr70"]
+[ext_resource type="PackedScene" uid="uid://brrhgbuh15k3n" path="res://scenes/stun_spell.tscn" id="5_q8u5g"]
+[ext_resource type="Script" uid="uid://bcnsllva85klv" path="res://scripts/quest_label.gd" id="6_wp0k4"]
+[ext_resource type="PackedScene" uid="uid://dolwakho7df0d" path="res://scenes/prop/table_long.tscn" id="6_xa025"]
+[ext_resource type="PackedScene" uid="uid://bwfpndbkx5kaw" path="res://scenes/prop/bed_floor.tscn" id="7_36rkl"]
+[ext_resource type="Script" uid="uid://brr40aa0ou5tt" path="res://scripts/interact_label.gd" id="7_lhr70"]
+[ext_resource type="PackedScene" uid="uid://c523elke0iphw" path="res://scenes/prop/table_medium_tablecloth.tscn" id="9_ebg2g"]
+[ext_resource type="PackedScene" uid="uid://21qblq257fc1" path="res://scenes/boss.tscn" id="9_wp0k4"]
+[ext_resource type="PackedScene" uid="uid://w6w6at12l66j" path="res://models/prop/sword_shield.gltf" id="10_2c4at"]
+[ext_resource type="PackedScene" uid="uid://blnhqpdifnn6d" path="res://scenes/GameMenu.tscn" id="10_lhr70"]
+[ext_resource type="PackedScene" uid="uid://3wih68vyh767" path="res://scenes/prop/torch_purple.tscn" id="11_ebg2g"]
+[ext_resource type="PackedScene" uid="uid://dmko1wodslj1p" path="res://models/prop/keg_decorated.gltf" id="11_g6wdg"]
+[ext_resource type="PackedScene" uid="uid://bpjojtmetc6ta" path="res://scenes/npc.tscn" id="12_bjd11"]
+[ext_resource type="PackedScene" uid="uid://4alr8tn0wwp2" path="res://models/prop/floor_wood_large.gltf" id="12_hq6as"]
+[ext_resource type="PackedScene" uid="uid://lnqj0nfmjad4" path="res://models/prop/banner_triple_red.gltf" id="13_kxyth"]
+[ext_resource type="PackedScene" uid="uid://c70vb58un6kr1" path="res://models/prop/box_stacked.gltf" id="14_cobve"]
+[ext_resource type="PackedScene" uid="uid://cgsodnos6gn6l" path="res://scenes/prop/table_long_tablecloth.tscn" id="15_2c4at"]
+[ext_resource type="PackedScene" uid="uid://b6o7lcy7adxmv" path="res://models/prop/pillar_decorated.gltf" id="16_8cp6k"]
+[ext_resource type="PackedScene" uid="uid://dowexj2ldxnm5" path="res://models/prop/pillar.gltf" id="17_8b871"]
+[ext_resource type="PackedScene" uid="uid://diljgriw3jyg3" path="res://models/prop/chest_gold.gltf" id="18_pdwbg"]
+[ext_resource type="PackedScene" uid="uid://coe07ele4oa4q" path="res://models/prop/coin_stack_large.gltf" id="19_5grtr"]
+[ext_resource type="PackedScene" uid="uid://beyia04ttirvl" path="res://models/prop/candle_triple.gltf" id="22_vua0o"]
+[ext_resource type="PackedScene" uid="uid://dpqa6l0tl8bfo" path="res://scenes/nature/Grass_2_C_Color1.tscn" id="23_5grtr"]
+[ext_resource type="PackedScene" uid="uid://dxtcosajamhfm" path="res://scenes/nature/Grass_2_D_Color1.tscn" id="24_vua0o"]
+[ext_resource type="PackedScene" uid="uid://qolc2t74qtyn" path="res://scenes/nature/Tree_1_A_Color1.tscn" id="25_t70y2"]
+[ext_resource type="PackedScene" uid="uid://gbb81j0xtolu" path="res://scenes/nature/Tree_3_A_Color1.tscn" id="26_8gny2"]
+[ext_resource type="PackedScene" uid="uid://dty0tr21j3388" path="res://scenes/prop/rubble_half.tscn" id="27_0qimb"]
+[ext_resource type="PackedScene" uid="uid://di4l35yyqmare" path="res://scenes/prop/rubble_large.tscn" id="28_in2eo"]
+[ext_resource type="PackedScene" uid="uid://ele2sd5h7sey" path="res://scenes/nature/Rock_3_A_Color1.tscn" id="29_dyyw8"]
+[ext_resource type="PackedScene" uid="uid://c20uwyx514nas" path="res://scenes/nature/Rock_3_H_Color1.tscn" id="30_gjpm3"]
+[ext_resource type="PackedScene" uid="uid://cbwgm7forikn6" path="res://scenes/prop/floor_dirt_large_rocky.tscn" id="31_knagv"]
+[ext_resource type="PackedScene" uid="uid://dvc4ak0x0nfci" path="res://models/prop/key.gltf" id="31_kxyth"]
+[ext_resource type="PackedScene" uid="uid://c5teeqji6rviw" path="res://scenes/prop/pillar_decorated.tscn" id="32_siyqs"]
+[ext_resource type="PackedScene" uid="uid://bhr7kembqr42x" path="res://models/items/Book_7.gltf" id="33_cobve"]
+[ext_resource type="PackedScene" uid="uid://7scj8hmegyt0" path="res://models/items/Necklace3.fbx" id="33_hq6as"]
+[ext_resource type="PackedScene" uid="uid://c2l0jxo8ra78k" path="res://models/prop/bottle_A_brown.gltf" id="33_kxyth"]
+[ext_resource type="PackedScene" uid="uid://d31w4lvnuv5ix" path="res://models/items/Snowflake1.fbx" id="36_cmqll"]
+[ext_resource type="PackedScene" uid="uid://driny4kr6wahx" path="res://scenes/prop/box_stacked.tscn" id="50_pb578"]
+[ext_resource type="PackedScene" uid="uid://dlng27kq7cv0i" path="res://scenes/prop/barrel_large_decorated.tscn" id="51_vshs7"]
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_0bbpv"]
+vertices = PackedVector3Array(-6.5, 5.5, -8.75, 6.5, 5.5, -8.75, 6.5, 5.5, -20.5, -6.5, 5.5, -20.5, 21.5, 5.5, -8.75, 34.5, 5.5, -8.75, 34.5, 5.5, -20.5, 21.5, 5.5, -20.5, -4.75, 0.5, -19, -4.75, 0.75, -19.75, -5.75, 0.5, -19.75, -5.25, 0.5, -17.75, -4.75, 0.5, -18.25, -5.75, 0.5, -16, -5.25, 0.5, -16, 6, 0.5, -16.25, 5.5, 0.5, -16.5, 5.25, 0.5, -16.25, 5.25, 0.5, -12, 5.5, 0.5, -12, 6, 0.5, -12.75, -4.75, 0.5, -15.5, -5.5, 0.5, -12, -5.25, 0.5, -12, -4.75, 0.5, -13.25, 4.75, 0.5, -13.25, 4.75, 0.5, -15.5, 3.25, 0.5, -15.5, 3.25, 0.5, -13.25, 2.75, 0.5, -16, 2.75, 0.5, -17.75, 1.25, 0.5, -18.25, -3.25, 0.5, -18.25, -3.25, 0.5, -19, -3.25, 0.5, -15.5, -3.25, 0.5, -13.25, -2.75, 0.5, -17.75, -1.25, 0.5, -18.25, -1.5, 0.5, -19.75, -3, 0.5, -19.75, 3.25, 0.5, -18.25, 4.75, 0.5, -18.25, 4.75, 0.5, -19, 3.25, 0.5, -19, 2.75, 0.5, -12, 3.25, 0.75, -19.75, 1.5, 0.5, -19.75, -2.75, 0.5, -16, -2.75, 0.5, -12, 5.25, 0.5, -17.75, 6, 0.5, -19.75, 5, 0.5, -19.75, 27.25, 0.5, -7, 29, 0.5, -7, 29, 0.5, -7.75, 27, 0.5, -8, 30.25, 0.5, -8.5, 30.25, 0.5, -10.5, 25.5, 0.5, -10, 25.75, 0.5, -8.5, 31, 0.5, -11.25, 34, 0.5, -19.5, 30.75, 0.5, -18, 30.25, 0.5, -17.5, 32.5, 0.5, -11.75, 34, 0.5, -11.5, 30.75, 0.5, -19.5, 25.75, 0.5, -17.5, 25.5, 0.5, -19.5, 22.25, 0.5, -19.5, 22.25, 0.5, -10.25, 28.75, 1.5, -18.5, 29.5, 1.5, -19, 29.5, 1.5, -19.5, 26.5, 1.5, -19.5, 27.25, 1.5, -18.5, 6, 0.5, -11.25, 4.75, 0.5, -10.75, 6, 0.5, -8, -3.25, 0.5, -10.75, -4.75, 0.5, -10.75, -5.75, 0.5, -8, -1, 0.5, -8, -0.75, 0.5, -7, 1, 0.5, -6.75, 1.25, 0.5, -8, 3.25, 0.5, -10.75, 31.25, 2.25, -9.75, 31.75, 2.5, -9, 31.75, 2.25, -10, 22.25, 2.5, -9.25, 22.25, 2.5, -8, 24.75, 2.25, -8.25, 23.5, 2, -8.75, 23.5, 2, -8.125, 20.5, 5.5, 6.75, 21, 5.5, 6.5, 20.75, 5.5, -6.5, 6.75, 5.5, -6.5, -6.75, 5.5, -6.5, 20.5, 5.5, 20.5, -20.5, 5.5, 20.5, -20.5, 5.5, -6.5, 21.5, 5.5, -6.75, 34.5, 5.5, 6.75, -5.5, 0.5, 3, -5.25, 0.5, 3.25, -4.75, 0.5, 2.75, -5.75, 0.5, 1.25, 4.75, 0.5, 2.75, 5.25, 0.5, 3.25, 5.5, 0.5, 3, 6, 0.5, 1.25, 0.5, 0.5, 10.5, 1.25, 0.5, 11.25, 1.5, 0.5, 10.25, 0.75, 0.5, 9.75, 1.25, 0.5, 6, 2.75, 0.5, 4.75, 2.75, 0.5, 3.25, -2.75, 0.5, 3.25, -2.75, 0.5, 4.75, -0.75, 0.5, 6.25, -4.75, 0.5, -1.75, -5.25, 0.5, -3, -5.5, 0.5, -3, -5.75, 0.5, -1.25, -3.25, 0.5, -1.75, -0.5, 0.5, 10.5, 0.75, 0.5, 9, 5.5, 0.5, -3, 5.25, 0.5, -3, 4.75, 0.5, -1.75, 6, 0.5, -1, 2.75, 0.5, -2.25, -2.75, 0.5, -2.25, -3.25, 0.5, 2.75, 3.25, 0.5, -1.75, -0.75, 0.5, 7.75, 1.25, 0.5, 8.5, -1.75, 0.5, -5.25, -2.75, 0.5, -5.25, -2.75, 0.5, -3.75, -0.75, 0.5, -6.25, -4.25, 0.5, 5.25, -4.25, 0.5, 6, 2.75, 0.5, -3.75, 2.75, 0.5, -5.25, 1.25, 0.5, -5.75, 4.25, 0.5, 6, 4.25, 0.5, 5.25, 3.25, 0.5, 2.75, 7, 0.5, 1, 7, 0.5, -0.75, -7, 0.5, -0.75, -6.75, 0.5, 1, -1.5, 0.5, 8.25, -1.75, 0.5, 11.5, 30.5, 0.5, -4.25, 32.75, 0.5, -4.75, 30, 0.5, -5, 26.25, 0.5, -5, 23, 0.5, -4.75, 25.5, 0.5, -4.25, 27.25, 0.5, -6.25, 29, 0.5, -6, 23.5, 0.5, -1.25, 23.25, 0.5, 2, 25.5, 0.5, 2.25, 25.5, 0.5, -1.5, 30.5, 0.5, -1.75, 33, 0.5, 2, 32.75, 0.5, -1.25, 31.25, 0.5, -1.25, 30.5, 0.5, 2.25, 25.5, 0.5, 5, 30.75, 0.5, 5, -19.75, 2.5, -5.75, -19.75, 2.25, -5, -19.25, 2.5, -5, -19.25, 2.5, -5.75, -16, 0.75, -5, -16, 1, -5.75, -16.25, 0.75, -5.25, -11.75, 1, -5.25, -11.75, 1, -5.75, -12.25, 1, -5.75, -12.25, 0.75, -5, -18, 0.5, -4.5, -19.5, 0.5, -4, -19.75, 0.5, -2.5, -17.5, 0.5, -2.25, -13.25, 0.5, -5, -15, 0.5, -5, -17.25, 0.5, -5.25, -17.25, 0.5, -5.75, -18, 0.5, -5.75, -17.5, 0.5, 2.5, -12.75, 0.5, 6, -8.5, 0.5, 2.5, -8.5, 0.5, -2.5, -19.25, 0.5, 2.5, -19.75, 0.5, 2.75, -19.75, 0.5, 3.5, -18.5, 0.5, 4, -10.75, 0.5, -5.25, -8, 0.5, -1, -8, 0.5, -2.25, -8, 0.5, 2.25, -7.75, 0.5, 1, -13.25, 0.5, -5.75, -14.75, 0.5, -5.75, -8, 0.5, -5.75, -10.75, 0.5, -5.75, -18, 0.5, 6, -15, 0.5, 6, -8, 0.5, 6, -14.75, 0.5, 7, -13, 0.5, 7, -3.25, 0.5, -4.25, -4.75, 0.5, -4.25, -5.75, 0.5, -5.75, 6, 0.5, -3.75, 6, 0.5, -5.75, 4.75, 0.5, -4.25, 3.25, 0.5, -4.25, 18.5, 0.5, 4, 20, 0.5, 4, 19.5, 0.5, 2.75, 18, 0.5, 4.5, 15.5, 0.5, 1.25, 15.25, 0.5, 1.75, 8.25, 0.5, 1.25, 8.25, 0.5, -1.25, 12.5, 0.5, -1.25, 11.5, 0.5, -4.75, 8.75, 0.5, -4.75, 12.5, 0.5, 1.25, 14.25, 0.5, -4.75, 11.75, 0.5, -5.25, 14, 0.5, -1.5, 8.25, 0.5, 4, 9.5, 0.5, 4, 8.25, 0.5, -5.25, 10, 0.5, 4.5, 13.25, 0.5, 1.75, 18, 0.5, 6, 10, 0.5, 6, 20, 0.5, -3.75, 20, 0.5, -5.25, 19.5, 0.5, -4.75, 16.75, 0.5, -4.75, 16.5, 0.5, -5.25, 15.75, 0.5, -5.25, 15.5, 0.5, -4.75, 15.5, 0.5, -1.25, 19.5, 0.5, -3.5, 22.5, 0.5, -1.75, 21.75, 0.5, -0.75, 22, 0.5, 1, 20, 0.5, -1, 20.25, 0.5, 1, 23.5, 1.5, -3.5, 23.5, 1.5, -2.5, 24.5, 1.5, -2.5, 24.5, 1.5, -3.5, 31.5, 1.5, -3.5, 31.5, 1.5, -2.5, 32.5, 1.5, -2.5, 32.5, 1.5, -3.5, -19.5, 1.5, -1.5, -19.5, 1.5, 1.5, -18.5, 1.5, 1.5, -18.5, 1.5, -1.5, -5.25, 0.5, 4.75, -5.75, 0.5, 6, 6, 0.5, 3.75, 5.25, 0.5, 4.75, 6, 0.5, 6, 23.5, 1.5, 3, 23.5, 1.5, 4, 24.5, 1.5, 4, 24.5, 1.5, 3, 31.5, 1.5, 3, 31.5, 1.5, 4, 32.5, 1.5, 4, 32.5, 1.5, 3, 8.25, 2.5, 5.25, 8.25, 2.25, 6, 8.75, 2.5, 6, 8.75, 2.5, 5.25, 19.25, 2.5, 5.25, 19.25, 2.25, 6, 19.75, 2.5, 6, 19.75, 2.5, 5.25, -14.75, 0.5, 7.75, -11, 0.75, 10, -11, 0.5, 8.25, -12.5, 0.5, 8.5, -12, 0.5, 10.5, -12, 0.5, 12, -15.5, 0.5, 17.5, -13.5, 0.75, 17.25, -13.5, 0.5, 16.75, -15.5, 0.5, 15.5, -15.5, 0.5, 8.5, -16.25, 0.5, 8.5, -16.75, 0.5, 10.25, -17.5, 0.5, 15.25, -11.75, 0.5, 17.25, -11, 0.5, 16.75, -11, 0.5, 12.25, -15.75, 0.5, 20, -15.75, 0.5, 17.75, -17.5, 0.5, 17.75, -19.75, 0.5, 20, -18, 0.5, 17.25, -18, 0.5, 15.75, -19.75, 0.5, 11, -9.25, 2.5, 8.25, -9.25, 2.5, 9.25, -8.25, 2.25, 9.25, -8.25, 2.25, 8.25, 7.75, 0.5, 13.25, 7, 0.5, 13.25, 7.25, 0.5, 15, 8.25, 0.5, 15.25, 8.5, 0.5, 12, 19.5, 0.5, 11, 20, 0.5, 10.75, 20, 0.5, 8.25, 8.25, 0.5, 8.25, 20, 0.5, 20, 20, 0.5, 17.25, 19.5, 0.5, 17, 8.25, 0.5, 20, 19.5, 0.5, 16, 20, 0.5, 15.75, 20, 0.5, 12.25, 19.5, 0.5, 12, -5.75, 0.5, 14.75, -5, 0.5, 15.5, -4.75, 0.5, 15, -4.75, 0.5, 13.25, -5.25, 0.5, 12.25, -6.25, 0.5, 13.25, -7.75, 0.5, 15, -7.75, 0.5, 13.25, -8.5, 0.5, 12, -8, 0.5, 10.5, -9.5, 0.5, 10.5, -9.5, 0.5, 11.75, -3, 0.5, 14.75, -3, 0.5, 12.75, -8.5, 0.5, 17.25, 3.75, 0.5, 12.5, 3.5, 0.5, 11.5, 2.75, 0.5, 12, 1, 0.5, 15, 1.25, 0.5, 15.5, 2.75, 0.5, 15, 3, 0.5, 15.75, 4.5, 0.5, 15, 6, 0.5, 13, 5.75, 0.5, 12, -1.25, 0.5, 13.25, -1.75, 0.5, 12.25, 5.25, 0.5, 15, 5.5, 0.5, 15.5, -2.25, 0.5, 15.75, -0.5, 0.5, 15.5, -0.25, 0.5, 15, 1.25, 0.5, 11.75, 0.25, 0.5, 13.25, 4, 0.5, 19.75, 6, 0.5, 20, 6, 0.5, 18.5)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(7, 6, 4), PackedInt32Array(4, 6, 5), PackedInt32Array(10, 9, 8), PackedInt32Array(12, 11, 8), PackedInt32Array(8, 11, 10), PackedInt32Array(14, 13, 11), PackedInt32Array(11, 13, 10), PackedInt32Array(15, 17, 16), PackedInt32Array(20, 19, 18), PackedInt32Array(14, 21, 13), PackedInt32Array(13, 21, 24), PackedInt32Array(13, 24, 23), PackedInt32Array(13, 23, 22), PackedInt32Array(17, 15, 26), PackedInt32Array(26, 15, 25), PackedInt32Array(25, 15, 20), PackedInt32Array(25, 20, 18), PackedInt32Array(25, 28, 26), PackedInt32Array(26, 28, 27), PackedInt32Array(31, 30, 29), PackedInt32Array(33, 32, 8), PackedInt32Array(8, 32, 12), PackedInt32Array(35, 24, 34), PackedInt32Array(34, 24, 21), PackedInt32Array(32, 33, 36), PackedInt32Array(36, 33, 39), PackedInt32Array(36, 39, 38), PackedInt32Array(36, 38, 37), PackedInt32Array(43, 42, 40), PackedInt32Array(40, 42, 41), PackedInt32Array(27, 28, 29), PackedInt32Array(29, 28, 44), PackedInt32Array(43, 40, 30), PackedInt32Array(43, 30, 45), PackedInt32Array(45, 30, 31), PackedInt32Array(45, 31, 46), PackedInt32Array(47, 36, 37), PackedInt32Array(34, 47, 35), PackedInt32Array(35, 47, 48), PackedInt32Array(31, 29, 37), PackedInt32Array(37, 29, 47), PackedInt32Array(47, 29, 44), PackedInt32Array(47, 44, 48), PackedInt32Array(17, 49, 16), PackedInt32Array(16, 49, 50), PackedInt32Array(41, 42, 49), PackedInt32Array(49, 42, 51), PackedInt32Array(49, 51, 50), PackedInt32Array(54, 53, 52), PackedInt32Array(52, 55, 54), PackedInt32Array(54, 55, 56), PackedInt32Array(56, 55, 57), PackedInt32Array(59, 58, 55), PackedInt32Array(55, 58, 57), PackedInt32Array(57, 58, 60), PackedInt32Array(62, 61, 63), PackedInt32Array(63, 61, 64), PackedInt32Array(64, 61, 65), PackedInt32Array(62, 66, 61), PackedInt32Array(68, 67, 69), PackedInt32Array(69, 67, 70), PackedInt32Array(70, 67, 58), PackedInt32Array(64, 60, 63), PackedInt32Array(63, 60, 67), PackedInt32Array(67, 60, 58), PackedInt32Array(72, 71, 73), PackedInt32Array(73, 71, 75), PackedInt32Array(73, 75, 74), PackedInt32Array(19, 76, 18), PackedInt32Array(18, 76, 77), PackedInt32Array(77, 76, 78), PackedInt32Array(80, 79, 81), PackedInt32Array(81, 79, 82), PackedInt32Array(23, 80, 22), PackedInt32Array(22, 80, 81), PackedInt32Array(83, 82, 84), PackedInt32Array(84, 82, 85), PackedInt32Array(77, 78, 86), PackedInt32Array(86, 78, 85), PackedInt32Array(86, 85, 44), PackedInt32Array(44, 85, 82), PackedInt32Array(44, 82, 79), PackedInt32Array(44, 79, 48), PackedInt32Array(89, 88, 87), PackedInt32Array(92, 94, 93), PackedInt32Array(93, 94, 91), PackedInt32Array(93, 91, 90), PackedInt32Array(96, 95, 97), PackedInt32Array(97, 95, 98), PackedInt32Array(1, 98, 0), PackedInt32Array(0, 98, 99), PackedInt32Array(98, 95, 99), PackedInt32Array(99, 95, 100), PackedInt32Array(99, 100, 101), PackedInt32Array(101, 102, 99), PackedInt32Array(103, 4, 5), PackedInt32Array(97, 103, 96), PackedInt32Array(96, 103, 104), PackedInt32Array(104, 103, 5), PackedInt32Array(106, 105, 107), PackedInt32Array(107, 105, 108), PackedInt32Array(110, 109, 111), PackedInt32Array(111, 109, 112), PackedInt32Array(116, 115, 113), PackedInt32Array(113, 115, 114), PackedInt32Array(118, 117, 119), PackedInt32Array(119, 117, 122), PackedInt32Array(119, 122, 121), PackedInt32Array(119, 121, 120), PackedInt32Array(124, 123, 125), PackedInt32Array(125, 123, 126), PackedInt32Array(123, 127, 126), PackedInt32Array(126, 127, 108), PackedInt32Array(116, 113, 129), PackedInt32Array(129, 113, 128), PackedInt32Array(131, 130, 132), PackedInt32Array(132, 130, 133), PackedInt32Array(137, 119, 134), PackedInt32Array(134, 119, 120), PackedInt32Array(134, 120, 136), PackedInt32Array(134, 136, 135), PackedInt32Array(129, 138, 139), PackedInt32Array(139, 138, 122), PackedInt32Array(139, 122, 117), PackedInt32Array(142, 141, 140), PackedInt32Array(143, 83, 84), PackedInt32Array(144, 121, 145), PackedInt32Array(145, 121, 122), PackedInt32Array(148, 147, 146), PackedInt32Array(150, 149, 118), PackedInt32Array(118, 149, 117), PackedInt32Array(107, 108, 136), PackedInt32Array(136, 108, 127), PackedInt32Array(136, 127, 135), PackedInt32Array(137, 151, 119), PackedInt32Array(84, 148, 143), PackedInt32Array(143, 148, 140), PackedInt32Array(152, 112, 153), PackedInt32Array(153, 112, 133), PackedInt32Array(132, 133, 137), PackedInt32Array(137, 133, 112), PackedInt32Array(137, 112, 109), PackedInt32Array(137, 109, 151), PackedInt32Array(155, 154, 108), PackedInt32Array(108, 154, 126), PackedInt32Array(138, 129, 156), PackedInt32Array(156, 129, 128), PackedInt32Array(156, 128, 157), PackedInt32Array(142, 140, 135), PackedInt32Array(135, 140, 148), PackedInt32Array(135, 148, 146), PackedInt32Array(135, 146, 134), PackedInt32Array(159, 158, 160), PackedInt32Array(163, 162, 161), PackedInt32Array(52, 53, 164), PackedInt32Array(164, 53, 165), PackedInt32Array(166, 169, 167), PackedInt32Array(167, 169, 168), PackedInt32Array(165, 160, 158), PackedInt32Array(164, 165, 161), PackedInt32Array(163, 161, 169), PackedInt32Array(169, 161, 165), PackedInt32Array(169, 165, 158), PackedInt32Array(169, 158, 170), PackedInt32Array(172, 171, 173), PackedInt32Array(173, 171, 174), PackedInt32Array(168, 174, 175), PackedInt32Array(175, 174, 176), PackedInt32Array(173, 174, 170), PackedInt32Array(170, 174, 169), PackedInt32Array(169, 174, 168), PackedInt32Array(180, 179, 177), PackedInt32Array(177, 179, 178), PackedInt32Array(183, 182, 181), PackedInt32Array(185, 184, 186), PackedInt32Array(186, 184, 187), PackedInt32Array(189, 188, 190), PackedInt32Array(190, 188, 191), PackedInt32Array(191, 188, 193), PackedInt32Array(191, 193, 192), PackedInt32Array(195, 194, 196), PackedInt32Array(196, 194, 188), PackedInt32Array(191, 192, 197), PackedInt32Array(197, 192, 200), PackedInt32Array(197, 200, 199), PackedInt32Array(197, 199, 198), PackedInt32Array(202, 201, 203), PackedInt32Array(203, 201, 204), PackedInt32Array(204, 201, 197), PackedInt32Array(183, 181, 194), PackedInt32Array(194, 181, 188), PackedInt32Array(184, 205, 187), PackedInt32Array(187, 205, 200), PackedInt32Array(200, 207, 206), PackedInt32Array(208, 199, 209), PackedInt32Array(209, 199, 206), PackedInt32Array(206, 199, 200), PackedInt32Array(210, 192, 211), PackedInt32Array(211, 192, 193), PackedInt32Array(213, 212, 205), PackedInt32Array(205, 212, 200), PackedInt32Array(192, 187, 200), PackedInt32Array(204, 197, 214), PackedInt32Array(214, 197, 215), PackedInt32Array(155, 209, 154), PackedInt32Array(154, 209, 206), PackedInt32Array(199, 216, 198), PackedInt32Array(188, 181, 193), PackedInt32Array(217, 215, 218), PackedInt32Array(218, 215, 198), PackedInt32Array(198, 215, 197), PackedInt32Array(141, 142, 219), PackedInt32Array(124, 125, 220), PackedInt32Array(220, 125, 221), PackedInt32Array(219, 220, 141), PackedInt32Array(141, 220, 221), PackedInt32Array(130, 131, 222), PackedInt32Array(222, 131, 224), PackedInt32Array(222, 224, 223), PackedInt32Array(225, 146, 147), PackedInt32Array(225, 147, 224), PackedInt32Array(224, 147, 223), PackedInt32Array(228, 227, 226), PackedInt32Array(226, 229, 228), PackedInt32Array(228, 229, 231), PackedInt32Array(228, 231, 230), PackedInt32Array(152, 153, 232), PackedInt32Array(232, 153, 233), PackedInt32Array(236, 235, 233), PackedInt32Array(233, 235, 234), PackedInt32Array(233, 234, 237), PackedInt32Array(233, 237, 232), PackedInt32Array(239, 238, 235), PackedInt32Array(235, 238, 240), PackedInt32Array(235, 240, 234), PackedInt32Array(242, 241, 232), PackedInt32Array(233, 243, 236), PackedInt32Array(242, 232, 244), PackedInt32Array(244, 232, 237), PackedInt32Array(244, 237, 245), PackedInt32Array(229, 246, 231), PackedInt32Array(231, 246, 245), PackedInt32Array(245, 246, 244), PackedInt32Array(244, 246, 247), PackedInt32Array(250, 249, 248), PackedInt32Array(252, 251, 253), PackedInt32Array(253, 251, 254), PackedInt32Array(254, 251, 255), PackedInt32Array(248, 256, 250), PackedInt32Array(250, 256, 251), PackedInt32Array(238, 254, 240), PackedInt32Array(240, 254, 255), PackedInt32Array(257, 166, 258), PackedInt32Array(258, 166, 259), PackedInt32Array(259, 166, 167), PackedInt32Array(256, 260, 251), PackedInt32Array(251, 260, 255), PackedInt32Array(255, 260, 230), PackedInt32Array(230, 260, 228), PackedInt32Array(260, 261, 228), PackedInt32Array(259, 261, 258), PackedInt32Array(258, 261, 260), PackedInt32Array(265, 264, 262), PackedInt32Array(262, 264, 263), PackedInt32Array(269, 268, 266), PackedInt32Array(266, 268, 267), PackedInt32Array(273, 272, 270), PackedInt32Array(270, 272, 271), PackedInt32Array(144, 145, 274), PackedInt32Array(274, 145, 275), PackedInt32Array(106, 274, 105), PackedInt32Array(105, 274, 275), PackedInt32Array(111, 276, 110), PackedInt32Array(110, 276, 277), PackedInt32Array(277, 276, 278), PackedInt32Array(150, 277, 149), PackedInt32Array(149, 277, 278), PackedInt32Array(282, 281, 279), PackedInt32Array(279, 281, 280), PackedInt32Array(286, 285, 283), PackedInt32Array(283, 285, 284), PackedInt32Array(290, 289, 287), PackedInt32Array(287, 289, 288), PackedInt32Array(294, 293, 291), PackedInt32Array(291, 293, 292), PackedInt32Array(295, 217, 218), PackedInt32Array(299, 298, 296), PackedInt32Array(296, 298, 297), PackedInt32Array(298, 299, 300), PackedInt32Array(302, 301, 303), PackedInt32Array(303, 301, 304), PackedInt32Array(307, 306, 305), PackedInt32Array(305, 298, 307), PackedInt32Array(307, 298, 300), PackedInt32Array(307, 300, 304), PackedInt32Array(307, 304, 308), PackedInt32Array(218, 298, 295), PackedInt32Array(295, 298, 305), PackedInt32Array(309, 303, 310), PackedInt32Array(310, 303, 304), PackedInt32Array(310, 304, 300), PackedInt32Array(310, 300, 311), PackedInt32Array(314, 313, 312), PackedInt32Array(316, 315, 317), PackedInt32Array(317, 315, 318), PackedInt32Array(314, 312, 316), PackedInt32Array(316, 312, 315), PackedInt32Array(317, 318, 308), PackedInt32Array(308, 318, 307), PackedInt32Array(322, 321, 319), PackedInt32Array(319, 321, 320), PackedInt32Array(325, 324, 323), PackedInt32Array(325, 323, 326), PackedInt32Array(326, 323, 327), PackedInt32Array(329, 328, 330), PackedInt32Array(330, 328, 327), PackedInt32Array(330, 327, 331), PackedInt32Array(333, 332, 334), PackedInt32Array(334, 332, 335), PackedInt32Array(326, 327, 335), PackedInt32Array(335, 327, 336), PackedInt32Array(335, 336, 334), PackedInt32Array(337, 336, 338), PackedInt32Array(338, 336, 339), PackedInt32Array(339, 336, 327), PackedInt32Array(327, 328, 339), PackedInt32Array(341, 340, 342), PackedInt32Array(342, 340, 343), PackedInt32Array(343, 340, 345), PackedInt32Array(343, 345, 344), PackedInt32Array(347, 345, 346), PackedInt32Array(346, 345, 340), PackedInt32Array(351, 350, 348), PackedInt32Array(348, 350, 349), PackedInt32Array(351, 348, 347), PackedInt32Array(342, 343, 352), PackedInt32Array(352, 343, 353), PackedInt32Array(351, 347, 311), PackedInt32Array(311, 347, 346), PackedInt32Array(311, 346, 354), PackedInt32Array(311, 354, 310), PackedInt32Array(357, 356, 355), PackedInt32Array(360, 359, 358), PackedInt32Array(361, 360, 362), PackedInt32Array(362, 360, 355), PackedInt32Array(362, 355, 363), PackedInt32Array(363, 355, 364), PackedInt32Array(353, 366, 365), PackedInt32Array(368, 367, 325), PackedInt32Array(325, 367, 324), PackedInt32Array(324, 367, 363), PackedInt32Array(370, 369, 371), PackedInt32Array(371, 369, 352), PackedInt32Array(371, 352, 365), PackedInt32Array(365, 352, 353), PackedInt32Array(363, 367, 362), PackedInt32Array(357, 355, 372), PackedInt32Array(372, 355, 373), PackedInt32Array(373, 355, 358), PackedInt32Array(358, 355, 360), PackedInt32Array(358, 371, 373), PackedInt32Array(373, 371, 365), PackedInt32Array(376, 375, 374)]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bjd11"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qmy6f"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mwfav"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3p2gp"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cvmbd"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4509804, 1)
+albedo_texture = SubResource("CompressedTexture2D_bjd11")
+roughness_texture = SubResource("CompressedTexture2D_3p2gp")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_mwfav")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_qmy6f")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ft6cd"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bb450"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nfivy"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1nqs0"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1iba3"]
+albedo_color = Color(0.5019608, 0.34901962, 0.29803923, 1)
+albedo_texture = SubResource("CompressedTexture2D_ft6cd")
+roughness_texture = SubResource("CompressedTexture2D_1nqs0")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_nfivy")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_bb450")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yxlcp"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ebg2g"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2ofn6"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xa025"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_36rkl"]
+albedo_color = Color(0.34901962, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_yxlcp")
+roughness_texture = SubResource("CompressedTexture2D_xa025")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_2ofn6")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_ebg2g")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fs0b5"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ma7h6"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e2s0e"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gsxep"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v0vrg"]
+albedo_color = Color(0.34901962, 0.2509804, 0.4509804, 1)
+albedo_texture = SubResource("CompressedTexture2D_fs0b5")
+roughness_texture = SubResource("CompressedTexture2D_gsxep")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_e2s0e")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_ma7h6")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dg70y"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pnhog"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2c4at"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_g6wdg"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hq6as"]
+albedo_color = Color(0.5019608, 0.38039216, 0.2509804, 1)
+albedo_texture = SubResource("CompressedTexture2D_dg70y")
+roughness_texture = SubResource("CompressedTexture2D_g6wdg")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_2c4at")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_pnhog")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_kxyth"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cobve"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cmqll"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8cp6k"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8b871"]
+albedo_color = Color(0.29803923, 0.34901962, 0.5019608, 1)
+albedo_texture = SubResource("CompressedTexture2D_kxyth")
+roughness_texture = SubResource("CompressedTexture2D_8cp6k")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_cmqll")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_cobve")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8b871"]
+load_path = "res://.godot/imported/WoodSiding_Color.jpg-19eaa52b35cf00b71ba82e10baf08a87.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pdwbg"]
+load_path = "res://.godot/imported/WoodSiding_AmbientOcclusion.jpg-a5709819eb4e79425f448cd69b22a42e.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5grtr"]
+load_path = "res://.godot/imported/WoodSiding_NormalGL.jpg-074810949168e1cdb65604c9d4084379.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vua0o"]
+load_path = "res://.godot/imported/WoodSiding_Roughness.jpg-bf394769fbb41a7b7320aada5d052d07.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t70y2"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_8b871")
+roughness_texture = SubResource("CompressedTexture2D_vua0o")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_5grtr")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_pdwbg")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8gny2"]
+load_path = "res://.godot/imported/WoodSiding_Color.jpg-19eaa52b35cf00b71ba82e10baf08a87.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_s3wmy"]
+load_path = "res://.godot/imported/WoodSiding_AmbientOcclusion.jpg-a5709819eb4e79425f448cd69b22a42e.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gdcyb"]
+load_path = "res://.godot/imported/WoodSiding_NormalGL.jpg-074810949168e1cdb65604c9d4084379.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oa6sj"]
+load_path = "res://.godot/imported/WoodSiding_Roughness.jpg-bf394769fbb41a7b7320aada5d052d07.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0f1tp"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_8gny2")
+roughness_texture = SubResource("CompressedTexture2D_oa6sj")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_gdcyb")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_s3wmy")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ylqph"]
+load_path = "res://.godot/imported/WoodSiding_Color.jpg-19eaa52b35cf00b71ba82e10baf08a87.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fcv70"]
+load_path = "res://.godot/imported/WoodSiding_AmbientOcclusion.jpg-a5709819eb4e79425f448cd69b22a42e.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_mou0d"]
+load_path = "res://.godot/imported/WoodSiding_NormalGL.jpg-074810949168e1cdb65604c9d4084379.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ugmlg"]
+load_path = "res://.godot/imported/WoodSiding_Roughness.jpg-bf394769fbb41a7b7320aada5d052d07.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qd1pt"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_ylqph")
+roughness_texture = SubResource("CompressedTexture2D_ugmlg")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_mou0d")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_fcv70")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_e2bht"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1x1rp"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qd1pt"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vwcyu"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rsknx"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_e2bht")
+roughness_texture = SubResource("CompressedTexture2D_vwcyu")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_qd1pt")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_1x1rp")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_1xgkc"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x1gp3"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_le2d2"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gexia"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fun0h"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_1xgkc")
+roughness_texture = SubResource("CompressedTexture2D_gexia")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_le2d2")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_x1gp3")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t70y2"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0f1tp"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_knagv"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0owt5"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o1tg2"]
+albedo_color = Color(0.4, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_t70y2")
+roughness_texture = SubResource("CompressedTexture2D_0owt5")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_knagv")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_0f1tp")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gia1l"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_aw8hi"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cm7k6"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_csfbn"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sj5fg"]
+albedo_color = Color(0.29803923, 0.32156864, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_gia1l")
+roughness_texture = SubResource("CompressedTexture2D_csfbn")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_cm7k6")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_aw8hi")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_oqdxe"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4pmbt"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4pegn"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_iarty"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tcd68"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_oqdxe")
+roughness_texture = SubResource("CompressedTexture2D_iarty")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_4pegn")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_4pmbt")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0qimb"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_in2eo"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dyyw8"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gjpm3"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knagv"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_0qimb")
+roughness_texture = SubResource("CompressedTexture2D_gjpm3")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_dyyw8")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_in2eo")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_siyqs"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pb578"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vshs7"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2ki8c"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0owt5"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_siyqs")
+roughness_texture = SubResource("CompressedTexture2D_2ki8c")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_vshs7")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_pb578")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o1tg2"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hyu0y"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lfilp"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_nu61c"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e2bht"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_o1tg2")
+roughness_texture = SubResource("CompressedTexture2D_nu61c")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_lfilp")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_hyu0y")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_a3hxr"]
+load_path = "res://.godot/imported/Bricks_Color.jpg-9adef544f992f796584892e7e0cd6611.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gcaob"]
+load_path = "res://.godot/imported/Bricks_AmbientOcclusion.jpg-022852795109c12c1af01f07ec5e87b1.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_aqa1v"]
+load_path = "res://.godot/imported/Bricks_NormalGL.jpg-8f793723c204985719f05f4f3467fc3c.s3tc.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8t8ul"]
+load_path = "res://.godot/imported/Bricks_Roughness.jpg-5121cbe1ba2b8d5a652d8c8f4f13ce9a.s3tc.ctex"
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1x1rp"]
+albedo_color = Color(0.54901963, 0.5019608, 0.4, 1)
+albedo_texture = SubResource("CompressedTexture2D_a3hxr")
+roughness_texture = SubResource("CompressedTexture2D_8t8ul")
+normal_enabled = true
+normal_texture = SubResource("CompressedTexture2D_aqa1v")
+ao_enabled = true
+ao_texture = SubResource("CompressedTexture2D_gcaob")
+uv1_scale = Vector3(0.3, 0.3, 0.3)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_elqb8"]
+
+[sub_resource type="Sky" id="Sky_rvslj"]
+sky_material = SubResource("ProceduralSkyMaterial_elqb8")
+
+[sub_resource type="Environment" id="Environment_qnwvq"]
+background_mode = 1
+background_color = Color(0.019607844, 0.03137255, 0.05882353, 1)
+sky = SubResource("Sky_rvslj")
+ambient_light_source = 2
+ambient_light_color = Color(0.2509804, 0.28235295, 0.4, 1)
+ambient_light_energy = 0.6
+tonemap_mode = 3
+ssao_enabled = true
+glow_enabled = true
+fog_enabled = true
+fog_light_color = Color(0.078431375, 0.101960786, 0.14901961, 1)
+fog_density = 0.02
+
+[node name="Main" type="Node3D" unique_id=1043360596]
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1076893679]
+navigation_mesh = SubResource("NavigationMesh_0bbpv")
+
+[node name="Level" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=286192365]
+use_collision = true
+
+[node name="Hub_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1911694381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Guard_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=741119688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.75, 0)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Side_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1707148449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1.75, 0)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Vault_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=401444010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, -14)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Hub_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=546416758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 0)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_cvmbd")
+
+[node name="Guard_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=609644375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2.25, 0)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_1iba3")
+
+[node name="Side_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1410062452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.25, 0)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_36rkl")
+
+[node name="Vault_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1178140825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, -14)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_v0vrg")
+
+[node name="Doorway_West" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=2063688568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.5, 0)
+operation = 2
+size = Vector3(3, 3, 3)
+material = ExtResource("1_qmy6f")
+
+[node name="Doorway_East" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=57085245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.5, 0)
+operation = 2
+size = Vector3(3, 3, 3)
+material = ExtResource("1_qmy6f")
+
+[node name="Doorway_North" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=700710905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -7)
+operation = 2
+size = Vector3(3, 3, 3)
+material = ExtResource("1_qmy6f")
+
+[node name="Library_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1137075532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 1.75, 0)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Crypt_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=832555363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 1.75, -14)
+size = Vector3(14, 6.5, 14)
+material = ExtResource("1_qmy6f")
+
+[node name="Library_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1240114983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 2.25, 0)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_hq6as")
+
+[node name="Crypt_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1986237761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 2.25, -14)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_8b871")
+
+[node name="Doorway_Library" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=341654384]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21, 1.5, 0)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_t70y2")
+
+[node name="Doorway_Crypt" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=906782706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 1.5, -7)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_0f1tp")
+
+[node name="Garden_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=976087728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 14)
+size = Vector3(14, 6.5, 14)
+material = SubResource("StandardMaterial3D_qd1pt")
+
+[node name="Catacombs_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1530299947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.75, 14)
+size = Vector3(14, 6.5, 14)
+material = SubResource("StandardMaterial3D_rsknx")
+
+[node name="Tower_Outer" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=2124083380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1.75, 14)
+size = Vector3(14, 6.5, 14)
+material = SubResource("StandardMaterial3D_fun0h")
+
+[node name="Garden_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1798457331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 14)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_o1tg2")
+
+[node name="Catacombs_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=368297914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 2.25, 14)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_sj5fg")
+
+[node name="Tower_Inner" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=755580008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 2.25, 14)
+operation = 2
+size = Vector3(13, 4.5, 13)
+material = SubResource("StandardMaterial3D_tcd68")
+
+[node name="Doorway_Garden" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=147532786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 7)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_knagv")
+
+[node name="Doorway_Catacombs" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1008910699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7, 1.5, 14)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_0owt5")
+
+[node name="Doorway_Tower" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=2037835582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, 1.5, 14)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_e2bht")
+
+[node name="Doorway_Loop" type="CSGBox3D" parent="NavigationRegion3D/Level" unique_id=1225361470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 1.5, 7)
+operation = 2
+size = Vector3(3, 3, 3)
+material = SubResource("StandardMaterial3D_1x1rp")
+
+[node name="Props" type="Node3D" parent="NavigationRegion3D" unique_id=2059445001]
+
+[node name="Pillar" parent="NavigationRegion3D/Props" unique_id=1469164827 instance=ExtResource("2_yxlcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -3)
+
+[node name="Pillar2" parent="NavigationRegion3D/Props" unique_id=1195929882 instance=ExtResource("2_yxlcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -3)
+
+[node name="Pillar3" parent="NavigationRegion3D/Props" unique_id=1269599015 instance=ExtResource("2_yxlcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, 4)
+
+[node name="Pillar4" parent="NavigationRegion3D/Props" unique_id=1515408808 instance=ExtResource("2_yxlcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 4)
+
+[node name="BannerRed" parent="NavigationRegion3D/Props" unique_id=1605208760 instance=ExtResource("3_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.25, -6.4)
+
+[node name="BannerRed2" parent="NavigationRegion3D/Props" unique_id=79273277 instance=ExtResource("3_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.25, -6.4)
+
+[node name="Barrel" parent="NavigationRegion3D/Props" unique_id=1476808377 instance=ExtResource("3_3p2gp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.5, 0, -5.5)
+
+[node name="CratesStacked" parent="NavigationRegion3D/Props" unique_id=1521053710 instance=ExtResource("5_2ofn6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.5, 0, 5.5)
+
+[node name="TableLong" parent="NavigationRegion3D/Props" unique_id=638640895 instance=ExtResource("6_xa025")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 0)
+
+[node name="BedFloor" parent="NavigationRegion3D/Props" unique_id=140661088 instance=ExtResource("7_36rkl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, -5.107348)
+
+[node name="BedFloor2" parent="NavigationRegion3D/Props" unique_id=1652797261 instance=ExtResource("7_36rkl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 0, -4.925313)
+
+[node name="WallShelves" parent="NavigationRegion3D/Props" unique_id=1949866859 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.025, 0, -6.229011)
+
+[node name="WallShelves2" parent="NavigationRegion3D/Props" unique_id=1817230849 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.028955, 0, -6.229011)
+
+[node name="WallShelves3" parent="NavigationRegion3D/Props" unique_id=187301004 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.051997, 0, -6.229011)
+
+[node name="Barrel2" parent="NavigationRegion3D/Props" unique_id=223503035 instance=ExtResource("3_3p2gp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.5, 0, 5.5)
+
+[node name="Barrel3" parent="NavigationRegion3D/Props" unique_id=1926441440 instance=ExtResource("3_3p2gp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 5.5)
+
+[node name="TableMediumTablecloth5" parent="NavigationRegion3D/Props" unique_id=1930111388 instance=ExtResource("9_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+
+[node name="WallShelves4" parent="NavigationRegion3D/Props" unique_id=1421029373 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 24, 0, 6.2)
+
+[node name="WallShelves5" parent="NavigationRegion3D/Props" unique_id=613475127 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28, 0, 6.2)
+
+[node name="WallShelves6" parent="NavigationRegion3D/Props" unique_id=740761917 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 32, 0, 6.2)
+
+[node name="WallShelves7" parent="NavigationRegion3D/Props" unique_id=1045643499 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 34.2, 0, 4)
+
+[node name="WallShelves8" parent="NavigationRegion3D/Props" unique_id=1890964999 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 34.2, 0, 0.026)
+
+[node name="WallShelves9" parent="NavigationRegion3D/Props" unique_id=1698033577 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 34.2, 0, -3.969)
+
+[node name="WallShelves10" parent="NavigationRegion3D/Props" unique_id=1592312526 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.052433, 0, -6.2398787)
+
+[node name="WallShelves11" parent="NavigationRegion3D/Props" unique_id=1565365016 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.926033, 0, -6.2398787)
+
+[node name="WallShelves12" parent="NavigationRegion3D/Props" unique_id=1228616936 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 21.512499, 0, -3.831799)
+
+[node name="WallShelves13" parent="NavigationRegion3D/Props" unique_id=564365952 instance=ExtResource("5_ft6cd")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 21.512499, 0, 4.0066466)
+
+[node name="TableMediumTablecloth" parent="NavigationRegion3D/Props" unique_id=416780638 instance=ExtResource("9_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -3)
+
+[node name="TableMediumTablecloth2" parent="NavigationRegion3D/Props" unique_id=1215802496 instance=ExtResource("9_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, -3)
+
+[node name="TableMediumTablecloth3" parent="NavigationRegion3D/Props" unique_id=760705435 instance=ExtResource("9_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0, 3.5)
+
+[node name="TableMediumTablecloth4" parent="NavigationRegion3D/Props" unique_id=986882039 instance=ExtResource("9_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, 3.5)
+
+[node name="sword_shield2" parent="NavigationRegion3D/Props" unique_id=2076000934 instance=ExtResource("10_2c4at")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 2.9, -20.5)
+
+[node name="keg_decorated2" parent="NavigationRegion3D/Props" unique_id=1310828472 instance=ExtResource("11_g6wdg")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 23.5, 0, -8.525)
+
+[node name="floor_wood_large2" parent="NavigationRegion3D/Props" unique_id=5366201 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 32.361576, -0.02, 4.758166)
+
+[node name="floor_wood_large3" parent="NavigationRegion3D/Props" unique_id=793006572 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 28.43696, -0.02, 4.758166)
+
+[node name="floor_wood_large4" parent="NavigationRegion3D/Props" unique_id=792689281 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 24.541069, -0.02, 4.758166)
+
+[node name="floor_wood_large5" parent="NavigationRegion3D/Props" unique_id=679458934 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 24.539278, -0.02, 0.7949381)
+
+[node name="floor_wood_large6" parent="NavigationRegion3D/Props" unique_id=1525203316 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 28.52252, -0.02, 0.7949381)
+
+[node name="floor_wood_large7" parent="NavigationRegion3D/Props" unique_id=818620257 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 32.512383, -0.02, 0.7949381)
+
+[node name="floor_wood_large8" parent="NavigationRegion3D/Props" unique_id=714722273 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 32.512383, -0.02, -3.1910677)
+
+[node name="floor_wood_large9" parent="NavigationRegion3D/Props" unique_id=478335768 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 28.52335, -0.02, -3.1910677)
+
+[node name="floor_wood_large10" parent="NavigationRegion3D/Props" unique_id=1087825996 instance=ExtResource("12_hq6as")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 24.541063, -0.02, -3.1910677)
+
+[node name="banner_triple_red2" parent="NavigationRegion3D/Props" unique_id=1911097179 instance=ExtResource("13_kxyth")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0.25, -20.5)
+
+[node name="banner_triple_red3" parent="NavigationRegion3D/Props" unique_id=612163117 instance=ExtResource("13_kxyth")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32, 0.25, -20.5)
+
+[node name="box_stacked2" parent="NavigationRegion3D/Props" unique_id=1773952518 instance=ExtResource("14_cobve")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 32.5, 0, -9.272)
+
+[node name="TableLongTablecloth" parent="NavigationRegion3D/Props" unique_id=2011995995 instance=ExtResource("15_2c4at")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 0, -19)
+
+[node name="pillar_decorated2" parent="NavigationRegion3D/Props" unique_id=815787555 instance=ExtResource("16_8cp6k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -17)
+
+[node name="pillar_decorated3" parent="NavigationRegion3D/Props" unique_id=124371182 instance=ExtResource("16_8cp6k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -17)
+
+[node name="pillar2" parent="NavigationRegion3D/Props" unique_id=324906533 instance=ExtResource("17_8b871")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -12)
+
+[node name="pillar3" parent="NavigationRegion3D/Props" unique_id=1170343918 instance=ExtResource("17_8b871")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -12)
+
+[node name="banner_triple_red4" parent="NavigationRegion3D/Props" unique_id=212121797 instance=ExtResource("13_kxyth")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.024, 0.6, -20.7)
+
+[node name="chest_gold2" parent="NavigationRegion3D/Props" unique_id=318317506 instance=ExtResource("18_pdwbg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -19.5)
+
+[node name="coin_stack_large2" parent="NavigationRegion3D/Props" unique_id=52777754 instance=ExtResource("19_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0, -20)
+
+[node name="coin_stack_large3" parent="NavigationRegion3D/Props" unique_id=935983433 instance=ExtResource("19_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -20)
+
+[node name="Decor" type="Node3D" parent="NavigationRegion3D" unique_id=1349287157]
+
+[node name="Torch" parent="NavigationRegion3D/Decor" unique_id=95211310 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 2.2, -3)
+
+[node name="Torch11" parent="NavigationRegion3D/Decor" unique_id=1461830547 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.8, 2.2, -3)
+
+[node name="Torch12" parent="NavigationRegion3D/Decor" unique_id=1873508223 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.8, 2.2, 3)
+
+[node name="Torch13" parent="NavigationRegion3D/Decor" unique_id=629534910 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.2, 2.2, -4)
+
+[node name="Torch14" parent="NavigationRegion3D/Decor" unique_id=398969938 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.2, 2.2, 4)
+
+[node name="Torch2" parent="NavigationRegion3D/Decor" unique_id=182321077 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 2.2, 3)
+
+[node name="Torch3" parent="NavigationRegion3D/Decor" unique_id=1846258495 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.2, 3)
+
+[node name="Torch4" parent="NavigationRegion3D/Decor" unique_id=1751472847 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.2, -3)
+
+[node name="Torch28" parent="NavigationRegion3D/Decor" unique_id=1508816381 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.2, 11.5)
+
+[node name="Torch38" parent="NavigationRegion3D/Decor" unique_id=1986939512 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.8, 2.2, 11.5)
+
+[node name="Torch40" parent="NavigationRegion3D/Decor" unique_id=242562103 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 2.2, 11.5)
+
+[node name="Torch39" parent="NavigationRegion3D/Decor" unique_id=1768273114 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20, 2.2, 16.5)
+
+[node name="Torch29" parent="NavigationRegion3D/Decor" unique_id=1320708641 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 2.2, 16)
+
+[node name="Torch30" parent="NavigationRegion3D/Decor" unique_id=2147172714 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.2, 2.2, 16.05)
+
+[node name="Torch31" parent="NavigationRegion3D/Decor" unique_id=426099904 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.2, 2.2, 11.5)
+
+[node name="Torch32" parent="NavigationRegion3D/Decor" unique_id=1509116075 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 2.2, 7.8)
+
+[node name="Torch33" parent="NavigationRegion3D/Decor" unique_id=676845334 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 2.2, 7.8)
+
+[node name="Torch34" parent="NavigationRegion3D/Decor" unique_id=731552822 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12, 2.2, 7.8)
+
+[node name="Torch35" parent="NavigationRegion3D/Decor" unique_id=1271920232 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 2.2, 7.8)
+
+[node name="Torch36" parent="NavigationRegion3D/Decor" unique_id=572485032 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.8, 2.2, 11.5)
+
+[node name="Torch37" parent="NavigationRegion3D/Decor" unique_id=1602850284 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -7.8, 2.2, 17)
+
+[node name="Torch24" parent="NavigationRegion3D/Decor" unique_id=1590075975 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.2, 2.2, -12)
+
+[node name="Torch25" parent="NavigationRegion3D/Decor" unique_id=502374569 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6.2, 2.2, -17)
+
+[node name="Torch26" parent="NavigationRegion3D/Decor" unique_id=1563153674 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.2, 2.2, -12)
+
+[node name="Torch27" parent="NavigationRegion3D/Decor" unique_id=597398130 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6.2, 2.2, -17)
+
+[node name="Torch5" parent="NavigationRegion3D/Decor" unique_id=91570216 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.85, 2.2, -3)
+
+[node name="Torch6" parent="NavigationRegion3D/Decor" unique_id=279079879 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.85, 2.2, 3)
+
+[node name="Torch7" parent="NavigationRegion3D/Decor" unique_id=1025176530 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.2, 2.2, 3)
+
+[node name="Torch8" parent="NavigationRegion3D/Decor" unique_id=1910907227 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 20.2, 2.2, -3)
+
+[node name="Torch9" parent="NavigationRegion3D/Decor" unique_id=1649128861 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 22.053688, 2.2, -2.1979308)
+
+[node name="Torch10" parent="NavigationRegion3D/Decor" unique_id=488176322 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 22.039064, 2.2, 2.3170612)
+
+[node name="Torch16" parent="NavigationRegion3D/Decor" unique_id=270271876 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.043, 2.2, 5.6)
+
+[node name="Torch17" parent="NavigationRegion3D/Decor" unique_id=126181951 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.045, 2.2, 5.6)
+
+[node name="Torch18" parent="NavigationRegion3D/Decor" unique_id=1614680523 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 33.65, 2.2, 2.07)
+
+[node name="Torch19" parent="NavigationRegion3D/Decor" unique_id=1319799512 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 33.65, 2.2, -2.052)
+
+[node name="Torch20" parent="NavigationRegion3D/Decor" unique_id=602724836 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.47887, 2.2, -5.70686)
+
+[node name="Torch21" parent="NavigationRegion3D/Decor" unique_id=596227631 instance=ExtResource("2_mwfav")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.57604, 2.2, -5.7140837)
+
+[node name="Torch22" parent="NavigationRegion3D/Decor" unique_id=1130317486 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 30.5, 2.2, -7.8)
+
+[node name="Torch23" parent="NavigationRegion3D/Decor" unique_id=687957038 instance=ExtResource("2_mwfav")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25.5, 2.2, -7.8)
+
+[node name="Torch15" parent="NavigationRegion3D/Decor" unique_id=1697727025 instance=ExtResource("11_ebg2g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 1.869811, 0)
+
+[node name="candle_triple2" parent="NavigationRegion3D/Decor" unique_id=831186612 instance=ExtResource("22_vua0o")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 26.48976, 1.0127531, -18.33868)
+
+[node name="candle_triple3" parent="NavigationRegion3D/Decor" unique_id=2013906291 instance=ExtResource("22_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.53863, 1.0127531, -18.33868)
+
+[node name="Grass2CColor1" parent="NavigationRegion3D/Decor" unique_id=195116800 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0403385, 0.047739416, 18.057878)
+collision = 2
+
+[node name="Grass2DColor1" parent="NavigationRegion3D/Decor" unique_id=469142292 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2333064, 0.047736365, 18.282288)
+collision = 2
+
+[node name="Grass2CColor2" parent="NavigationRegion3D/Decor" unique_id=1530098295 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.862264, 0.047739416, 8.028597)
+collision = 2
+
+[node name="Grass2DColor2" parent="NavigationRegion3D/Decor" unique_id=1774742191 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.6692963, 0.047736365, 8.253006)
+collision = 2
+
+[node name="Grass2CColor4" parent="NavigationRegion3D/Decor" unique_id=1855472211 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7435007, 0.047739416, 9.184758)
+collision = 2
+
+[node name="Grass2DColor4" parent="NavigationRegion3D/Decor" unique_id=1146589180 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5505328, 0.047736365, 9.409167)
+collision = 2
+
+[node name="Grass2CColor5" parent="NavigationRegion3D/Decor" unique_id=1558034814 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0271397, 0.047739416, 9.184758)
+collision = 2
+
+[node name="Grass2DColor5" parent="NavigationRegion3D/Decor" unique_id=1276756704 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8341715, 0.047736365, 9.409167)
+collision = 2
+
+[node name="Grass2CColor6" parent="NavigationRegion3D/Decor" unique_id=939736810 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.054002, 0.047739416, 10.071397)
+collision = 2
+
+[node name="Grass2DColor6" parent="NavigationRegion3D/Decor" unique_id=1541000074 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.8610334, 0.047736365, 10.295806)
+collision = 2
+
+[node name="Grass2CColor7" parent="NavigationRegion3D/Decor" unique_id=1031873318 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0703874, 0.047739416, 10.514453)
+collision = 2
+
+[node name="Grass2DColor7" parent="NavigationRegion3D/Decor" unique_id=31784529 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.877419, 0.047736365, 10.738862)
+collision = 2
+
+[node name="Grass2CColor8" parent="NavigationRegion3D/Decor" unique_id=1872271240 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.112612, 0.047739416, 11.29751)
+collision = 2
+
+[node name="Grass2DColor8" parent="NavigationRegion3D/Decor" unique_id=1688468990 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9196436, 0.047736365, 11.521919)
+collision = 2
+
+[node name="Grass2CColor9" parent="NavigationRegion3D/Decor" unique_id=442867059 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.228298, 0.047739416, 11.704563)
+collision = 2
+
+[node name="Grass2DColor9" parent="NavigationRegion3D/Decor" unique_id=1664115715 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.03533, 0.047736365, 11.928972)
+collision = 2
+
+[node name="Grass2CColor10" parent="NavigationRegion3D/Decor" unique_id=699766775 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.228298, 0.047739416, 17.193521)
+collision = 2
+
+[node name="Grass2DColor10" parent="NavigationRegion3D/Decor" unique_id=1267984527 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.03533, 0.047736365, 17.41793)
+collision = 2
+
+[node name="Grass2CColor11" parent="NavigationRegion3D/Decor" unique_id=1459196711 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.2694745, 0.047739416, 16.588837)
+collision = 2
+
+[node name="Grass2DColor11" parent="NavigationRegion3D/Decor" unique_id=1337919998 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0765061, 0.047736365, 16.813246)
+collision = 2
+
+[node name="Grass2CColor12" parent="NavigationRegion3D/Decor" unique_id=1312688982 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0426173, 0.047739416, 15.923056)
+collision = 2
+
+[node name="Grass2DColor12" parent="NavigationRegion3D/Decor" unique_id=366100386 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.849649, 0.047736365, 16.147465)
+collision = 2
+
+[node name="Grass2CColor13" parent="NavigationRegion3D/Decor" unique_id=1597066746 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5582423, 0.047739416, 18.237776)
+collision = 2
+
+[node name="Grass2DColor13" parent="NavigationRegion3D/Decor" unique_id=1641989984 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.365274, 0.047736365, 18.462185)
+collision = 2
+
+[node name="Grass2CColor14" parent="NavigationRegion3D/Decor" unique_id=1339904593 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.3408957, 0.047739416, 19.305424)
+collision = 2
+
+[node name="Grass2DColor14" parent="NavigationRegion3D/Decor" unique_id=977034226 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.1479273, 0.047736365, 19.529833)
+collision = 2
+
+[node name="Grass2CColor15" parent="NavigationRegion3D/Decor" unique_id=667291407 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7738757, 0.047739416, 19.305424)
+collision = 2
+
+[node name="Grass2DColor15" parent="NavigationRegion3D/Decor" unique_id=1939267078 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4190927, 0.047736365, 19.529833)
+collision = 2
+
+[node name="Grass2CColor16" parent="NavigationRegion3D/Decor" unique_id=1017214812 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7738757, 0.047739416, 17.241905)
+collision = 2
+
+[node name="Grass2DColor16" parent="NavigationRegion3D/Decor" unique_id=314203611 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4190927, 0.047736365, 17.466314)
+collision = 2
+
+[node name="Grass2CColor17" parent="NavigationRegion3D/Decor" unique_id=1636642410 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2747521, 0.047739416, 17.241905)
+collision = 2
+
+[node name="Grass2DColor17" parent="NavigationRegion3D/Decor" unique_id=156945931 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4677205, 0.047736365, 17.466314)
+collision = 2
+
+[node name="Grass2CColor18" parent="NavigationRegion3D/Decor" unique_id=258369176 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2293992, 0.047739416, 16.079918)
+collision = 2
+
+[node name="Grass2DColor18" parent="NavigationRegion3D/Decor" unique_id=1257293931 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4223676, 0.047736365, 16.304327)
+collision = 2
+
+[node name="Grass2CColor19" parent="NavigationRegion3D/Decor" unique_id=1987455072 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.61620235, 0, 16.78337)
+collision = 2
+
+[node name="Grass2DColor19" parent="NavigationRegion3D/Decor" unique_id=1494650984 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.8091707, 0, 17.007778)
+collision = 2
+
+[node name="Grass2CColor20" parent="NavigationRegion3D/Decor" unique_id=12248239 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2014933, 0, 8.103557)
+collision = 2
+
+[node name="Grass2DColor20" parent="NavigationRegion3D/Decor" unique_id=931250347 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3944616, 0, 8.327966)
+collision = 2
+
+[node name="Grass2CColor21" parent="NavigationRegion3D/Decor" unique_id=485363178 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.00911, 0, 9.350854)
+collision = 2
+
+[node name="Grass2DColor21" parent="NavigationRegion3D/Decor" unique_id=510715784 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2020783, 0, 9.575263)
+collision = 2
+
+[node name="Grass2CColor22" parent="NavigationRegion3D/Decor" unique_id=1438099825 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5622072, 0, 10.477197)
+collision = 2
+
+[node name="Grass2DColor22" parent="NavigationRegion3D/Decor" unique_id=845191419 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.7551756, 0, 10.701606)
+collision = 2
+
+[node name="Grass2CColor23" parent="NavigationRegion3D/Decor" unique_id=952674179 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2568035, 0, 10.974665)
+collision = 2
+
+[node name="Grass2DColor23" parent="NavigationRegion3D/Decor" unique_id=261646226 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.449772, 0, 11.199074)
+collision = 2
+
+[node name="Grass2CColor24" parent="NavigationRegion3D/Decor" unique_id=1044651316 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7749019, 0, 9.348712)
+collision = 2
+
+[node name="Grass2DColor24" parent="NavigationRegion3D/Decor" unique_id=548098345 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9678702, 0, 9.573121)
+collision = 2
+
+[node name="Grass2CColor3" parent="NavigationRegion3D/Decor" unique_id=1285526280 instance=ExtResource("23_5grtr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5541153, 0.047739416, 18.057878)
+collision = 2
+
+[node name="Grass2DColor3" parent="NavigationRegion3D/Decor" unique_id=596730766 instance=ExtResource("24_vua0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3611474, 0.047736365, 18.282288)
+collision = 2
+
+[node name="Tree1AColor1" parent="NavigationRegion3D/Decor" unique_id=1224120427 instance=ExtResource("25_t70y2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4038777, 0.26131824, 18.895918)
+
+[node name="Tree1AColor2" parent="NavigationRegion3D/Decor" unique_id=838856147 instance=ExtResource("25_t70y2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.3559327, 0.26131824, 9.110705)
+
+[node name="Tree1AColor3" parent="NavigationRegion3D/Decor" unique_id=614251044 instance=ExtResource("25_t70y2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14683783, 0.26131824, 16.59859)
+
+[node name="Tree3AColor1" parent="NavigationRegion3D/Decor" unique_id=1418025328 instance=ExtResource("26_8gny2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9720325, 0.26131848, 18.02954)
+
+[node name="Tree3AColor2" parent="NavigationRegion3D/Decor" unique_id=352002868 instance=ExtResource("26_8gny2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.9720325, 0.26131848, 8.214911)
+
+[node name="Tree3AColor3" parent="NavigationRegion3D/Decor" unique_id=727694537 instance=ExtResource("26_8gny2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01046133, 0.26131848, 11.634151)
+
+[node name="RubbleHalf" parent="NavigationRegion3D/Decor" unique_id=1801688732 instance=ExtResource("27_0qimb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.521027, 9.597306e-07, 9.062932)
+
+[node name="RubbleLarge" parent="NavigationRegion3D/Decor" unique_id=1115039659 instance=ExtResource("28_in2eo")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11.735171, 4.7683716e-07, 18.8061)
+
+[node name="Rock3AColor1" parent="NavigationRegion3D/Decor" unique_id=434103461 instance=ExtResource("29_dyyw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.929294, 0.46530184, 8.348946)
+
+[node name="Rock3AColor2" parent="NavigationRegion3D/Decor" unique_id=845080756 instance=ExtResource("29_dyyw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.929294, 0.46530184, 9.387749)
+
+[node name="Rock3AColor3" parent="NavigationRegion3D/Decor" unique_id=1391922597 instance=ExtResource("29_dyyw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.988969, 0.46530184, 9.387749)
+
+[node name="Rock3AColor4" parent="NavigationRegion3D/Decor" unique_id=1997639188 instance=ExtResource("29_dyyw8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.057339, 0.46530184, 9.387749)
+
+[node name="Rock3HColor1" parent="NavigationRegion3D/Decor" unique_id=1007217207 instance=ExtResource("30_gjpm3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.772384, 0.9761515, 8.962131)
+
+[node name="Rock3HColor2" parent="NavigationRegion3D/Decor" unique_id=467219903 instance=ExtResource("30_gjpm3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.464584, 0.9761515, 7.978033)
+
+[node name="Rock3HColor3" parent="NavigationRegion3D/Decor" unique_id=1827000348 instance=ExtResource("30_gjpm3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.063858, 0.9761515, 7.978033)
+
+[node name="FloorDirtLargeRocky" parent="NavigationRegion3D/Decor" unique_id=895456810 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.48596, 0, 18.318893)
+
+[node name="FloorDirtLargeRocky2" parent="NavigationRegion3D/Decor" unique_id=357256597 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.48596, 0, 14.327427)
+
+[node name="FloorDirtLargeRocky3" parent="NavigationRegion3D/Decor" unique_id=1187845666 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.48596, 0, 10.330411)
+
+[node name="FloorDirtLargeRocky4" parent="NavigationRegion3D/Decor" unique_id=681082535 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.496002, 0, 9.541481)
+
+[node name="FloorDirtLargeRocky5" parent="NavigationRegion3D/Decor" unique_id=1913495595 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.519024, 0, 9.541481)
+
+[node name="FloorDirtLargeRocky6" parent="NavigationRegion3D/Decor" unique_id=1369591726 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.519024, 0, 13.540445)
+
+[node name="FloorDirtLargeRocky7" parent="NavigationRegion3D/Decor" unique_id=1016658736 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.519024, 0, 17.530548)
+
+[node name="FloorDirtLargeRocky8" parent="NavigationRegion3D/Decor" unique_id=1950315180 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.519024, 0, 18.415394)
+
+[node name="FloorDirtLargeRocky9" parent="NavigationRegion3D/Decor" unique_id=1018479071 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.531087, 0, 18.415394)
+
+[node name="FloorDirtLargeRocky10" parent="NavigationRegion3D/Decor" unique_id=190099551 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.630409, 0, 18.415394)
+
+[node name="FloorDirtLargeRocky11" parent="NavigationRegion3D/Decor" unique_id=1815239555 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.630409, 0, 14.438034)
+
+[node name="FloorDirtLargeRocky12" parent="NavigationRegion3D/Decor" unique_id=353646683 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.630409, 0, 10.493551)
+
+[node name="FloorDirtLargeRocky13" parent="NavigationRegion3D/Decor" unique_id=674246549 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.630409, 0, 9.4834385)
+
+[node name="FloorDirtLargeRocky14" parent="NavigationRegion3D/Decor" unique_id=1151323269 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.913984, 0, 9.4834385)
+
+[node name="FloorDirtLargeRocky15" parent="NavigationRegion3D/Decor" unique_id=1536940385 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.913984, 0, 12.615024)
+
+[node name="FloorDirtLargeRocky16" parent="NavigationRegion3D/Decor" unique_id=746290675 instance=ExtResource("31_knagv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.913984, 0, 15.652322)
+
+[node name="PillarDecorated" parent="NavigationRegion3D/Decor" unique_id=345588240 instance=ExtResource("32_siyqs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.817415, 1.1920929e-07, 16.492481)
+
+[node name="Pillar" parent="NavigationRegion3D/Decor" unique_id=530477202 instance=ExtResource("2_yxlcp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.795919, -1.1920929e-07, 11.128193)
+
+[node name="Enemy (first)" parent="." unique_id=262513256 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 0.1, -3)
+
+[node name="Enemy (second)" parent="." unique_id=948238439 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 0.1, 3)
+
+[node name="Enemy (third)" parent="." unique_id=98862430 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 25.5, 0.1, -3)
+
+[node name="Enemy (fourth)" parent="." unique_id=807540131 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 30, 0.1, -3)
+
+[node name="Enemy (fifth)" parent="." unique_id=1653948632 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 0.1, 4)
+
+[node name="Enemy (sixth)" parent="." unique_id=1487801789 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25, 0.1, -16)
+
+[node name="Enemy (seventh)" parent="." unique_id=1399760018 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 31, 0.1, -16)
+
+[node name="Enemy (quest first)" parent="." unique_id=466908924 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -17, 0.1, 11)
+quest_tag = "catacomb_skeleton"
+
+[node name="Enemy (quest second)" parent="." unique_id=1655818551 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -13.849444, 0.1, 11)
+quest_tag = "catacomb_skeleton"
+
+[node name="Enemy (quest third)" parent="." unique_id=1565095265 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -17, 0.1, 13.689697)
+quest_tag = "catacomb_skeleton"
+
+[node name="Enemy (quest fourth)" parent="." unique_id=2026207650 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11, 0.1, 12.770617)
+quest_tag = "catacomb_skeleton"
+
+[node name="Enemy (quest fifth)" parent="." unique_id=1761594489 instance=ExtResource("4_rarhs")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -14, 0.1, 15.326599)
+quest_tag = "catacomb_skeleton"
+
+[node name="Player" parent="." unique_id=1004796886 instance=ExtResource("1_elqb8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=454585458]
+transform = Transform3D(0.8660254, 0.38302222, -0.32139382, 0, 0.64278764, 0.76604444, 0.5, -0.66341394, 0.5566704, 0, 0, 0)
+light_color = Color(0.6, 0.69803923, 1, 1)
+light_energy = 0.35
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=264752919]
+environment = SubResource("Environment_qnwvq")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1483336316]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=2044853087]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "+"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer" unique_id=1012071331]
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 312.0
+offset_bottom = 34.0
+show_percentage = false
+script = ExtResource("3_0bbpv")
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=1015577610]
+custom_minimum_size = Vector2(700, 0)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -28.0
+offset_right = 20.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+autowrap_mode = 3
+script = ExtResource("7_lhr70")
+
+[node name="ProgressBar2" type="ProgressBar" parent="CanvasLayer" unique_id=1986160669]
+custom_minimum_size = Vector2(500, 24)
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_right = 250.0
+offset_bottom = 27.0
+grow_horizontal = 2
+show_percentage = false
+script = ExtResource("5_lhr70")
+
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1597417068]
+custom_minimum_size = Vector2(350, 0)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -360.0
+offset_top = 14.0
+offset_right = -10.0
+offset_bottom = 37.0
+grow_horizontal = 0
+horizontal_alignment = 2
+autowrap_mode = 3
+script = ExtResource("6_wp0k4")
+
+[node name="Door" parent="." unique_id=1189115634 instance=ExtResource("3_nxtc6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7)
+required_key = "red_key"
+
+[node name="Door 2" parent="." unique_id=2092224521 instance=ExtResource("3_nxtc6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -7)
+required_key = "crypt_key"
+
+[node name="Door 3" parent="." unique_id=1617161995 instance=ExtResource("3_nxtc6")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7, 0, 14)
+required_key = "tower_key"
+
+[node name="Key Pickup" parent="." unique_id=1666528370 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.282999, 0.39721495, 0)
+display_name = "Red Key"
+model_scene = ExtResource("31_kxyth")
+model_height = 1.0
+tint = Color(1, 0.3019608, 0, 1)
+
+[node name="Crypt Key" parent="." unique_id=2019037781 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 31.302034, 0.3578605, 4)
+display_name = "Crypt Key"
+item_id = "crypt_key"
+model_scene = ExtResource("31_kxyth")
+model_height = 1.0
+tint = Color(0.8509804, 0.93333334, 1, 1)
+
+[node name="Spell Pickup" parent="." unique_id=1512212293 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.184275, 0.40497154, 0.767395)
+item_type = 2
+display_name = "Stun"
+spell_scene = ExtResource("5_q8u5g")
+model_scene = ExtResource("33_cobve")
+model_scale = 2.0
+
+[node name="Health Pickup" parent="." unique_id=1861717423 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, -0.2809955, 5)
+item_type = 1
+display_name = "Potion"
+amount = 30
+model_scene = ExtResource("33_kxyth")
+tint = Color(1, 0.3019608, 0.38039216, 1)
+
+[node name="Health Pickup2" parent="." unique_id=1355549323 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 19.5)
+item_type = 1
+display_name = "Potion"
+amount = 30
+model_scene = ExtResource("33_kxyth")
+tint = Color(1, 0.3019608, 0.38039216, 1)
+
+[node name="Health Pickup3" parent="." unique_id=1927454433 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, 12)
+item_type = 1
+display_name = "Potion"
+amount = 30
+model_scene = ExtResource("33_kxyth")
+tint = Color(1, 0.3019608, 0.38039216, 1)
+
+[node name="locket" parent="." unique_id=1810409157 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0.43241334, -18.27975)
+display_name = "Silver Locket"
+item_id = "silver_locket"
+amount = 30
+model_scene = ExtResource("33_hq6as")
+tint = Color(0.5372549, 0.74509805, 1, 1)
+
+[node name="moonpetal 1" parent="." unique_id=1187745648 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, 19.5)
+display_name = "Moonpetal"
+item_id = "moonpetal"
+amount = 30
+model_scene = ExtResource("36_cmqll")
+tint = Color(0.5372549, 0.74509805, 1, 1)
+
+[node name="moonpetal 2" parent="." unique_id=215517285 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.5, 0, 19.5)
+display_name = "Moonpetal"
+item_id = "moonpetal"
+amount = 30
+model_scene = ExtResource("36_cmqll")
+tint = Color(0.5372549, 0.74509805, 1, 1)
+
+[node name="moonpetal 3" parent="." unique_id=60184113 instance=ExtResource("4_jlsqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 19)
+display_name = "Moonpetal"
+item_id = "moonpetal"
+amount = 30
+model_scene = ExtResource("36_cmqll")
+tint = Color(0.5372549, 0.74509805, 1, 1)
+
+[node name="Boss" parent="." unique_id=862686968 instance=ExtResource("9_wp0k4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.1, -17)
+max_health = null
+move_speed = null
+detect_range = null
+turn_speed = null
+repath_interval = null
+melee_range = null
+melee_damage = null
+melee_cooldown = null
+melee_windup = null
+orb_damage = null
+orb_cooldown = null
+shield_damage_multiplier = null
+vulnerable_time = null
+stagger_time = null
+engage_pause = null
+death_delay = null
+
+[node name="GameMenu" parent="." unique_id=618949500 instance=ExtResource("10_lhr70")]
+
+[node name="NPC" parent="." unique_id=994017284 instance=ExtResource("12_bjd11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -4)
+
+[node name="NPC(Captain)" parent="." unique_id=1958311335 instance=ExtResource("12_bjd11")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -2.9213588, 0, 10.844901)
+npc_name = "Captain"
+quest_id = "restless_dead"
+tint = Color(1, 0.69803923, 0.69803923, 1)
+intro_text = "Soldier! The catacombs west of the garden are crawling with restless skeletons. Put five of them down and I will give you the key to the old watchtower."
+reminder_text = "Five skeletons in the catacombs, to the west. Don't come back until it's done."
+ready_text = "Well fought! The catacombs are quiet again. Here, take the tower key."
+complete_text = "The key is yours. The tower door is on the east side of the garden."
+after_text = "Stay sharp out there."
+
+[node name="NPC(Gardener)" parent="." unique_id=1835659323 instance=ExtResource("12_bjd11")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 3, 0, 12)
+npc_name = "Gardener"
+quest_id = "moonpetals"
+tint = Color(0.69803923, 1, 0.69803923, 1)
+intro_text = "Oh, hello! My moonpetals were scattered. One hides in a corner of my garden, one in the catacombs, and one high in the tower. Bring me all three and I'll teach you a nature spell."
+reminder_text = "Three moonpetals: the garden, the catacombs, and the tower. The tower is locked, ask the Captain."
+ready_text = "All three! They glow so beautifully. Here, take this."
+complete_text = "Thorn Bolt is yours, and your health has grown too. Use it well!"
+after_text = "The garden is thriving again, thanks to you."
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=763935561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -14.5)
+light_color = Color(1, 0.29803923, 0.2, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=73953171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.832598, 2.4988744, 0.0044556856)
+light_color = Color(1, 0.59607846, 0.2, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=54554430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012298584, 2.4988744, -2.6434894)
+light_color = Color(1, 0.45882353, 0.24705882, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="." unique_id=199960915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8416452, 2.6773136, 14.166129)
+light_color = Color(0.69803923, 1, 0.69803923, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D7" type="OmniLight3D" parent="." unique_id=770363975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.567708, 2.6773136, 14.166129)
+light_color = Color(0.69803923, 1, 0.69803923, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D5" type="OmniLight3D" parent="." unique_id=372489141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.01668, 2.4438448, 14.166129)
+light_color = Color(0.5212447, 0.7643286, 0.76399386, 1)
+light_energy = 10.0
+
+[node name="OmniLight3D6" type="OmniLight3D" parent="." unique_id=1491471819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.398198, 2.4438448, 14.166129)
+light_color = Color(0.8627451, 0.5529412, 0.09411765, 1)
+light_energy = 10.0
+
+[node name="CratesStacked" parent="." unique_id=1387233765 instance=ExtResource("5_2ofn6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.662233, 4.2884108e-06, 19.38133)
+
+[node name="CratesStacked2" parent="." unique_id=90193583 instance=ExtResource("5_2ofn6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.581704, 4.2884108e-06, 8.848423)
+
+[node name="BoxStacked" parent="." unique_id=2082534087 instance=ExtResource("50_pb578")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 19.33156, 3.994367e-07, 18.292917)
+
+[node name="BarrelLargeDecorated" parent="." unique_id=2128494045 instance=ExtResource("51_vshs7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.4731655, 0.001991257, 8.55799)
+
+[node name="BarrelLargeDecorated2" parent="." unique_id=1092001438 instance=ExtResource("51_vshs7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.527273, 0.001991257, 8.55799)
+
+[node name="BoxStacked2" parent="." unique_id=1647976275 instance=ExtResource("50_pb578")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.810837, 0, 9.288744)

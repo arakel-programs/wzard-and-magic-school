@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bwsifyemelo0a"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_krdb5"]
+[ext_resource type="PackedScene" uid="uid://b5f7s18rgblaj" path="res://models/prop/barrier_half.gltf" id="2_sul32"]
+
+[node name="BarrierHalf" type="Node3D" unique_id=2076012088]
+script = ExtResource("1_krdb5")
+
+[node name="barrier_half2" type="Node3D" parent="." unique_id=1151024011 instance=ExtResource("2_sul32")]

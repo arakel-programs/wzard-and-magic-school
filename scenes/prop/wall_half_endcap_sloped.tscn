@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cw6x8nwpk1db3"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_eltyt"]
+[ext_resource type="PackedScene" uid="uid://dq7cq7sypu5gq" path="res://models/prop/wall_half_endcap_sloped.gltf" id="2_go3yl"]
+
+[node name="WallHalfEndcapSloped" type="Node3D" unique_id=146093526]
+script = ExtResource("1_eltyt")
+
+[node name="wall_half_endcap_sloped2" type="Node3D" parent="." unique_id=169927994 instance=ExtResource("2_go3yl")]

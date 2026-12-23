@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://brrhgbuh15k3n"]
+
+[ext_resource type="Script" uid="uid://csmrk85vg82o8" path="res://scripts/spell.gd" id="1_3qsuv"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_liwtx"]
+radius = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3qsuv"]
+albedo_color = Color(0, 0.72156864, 1, 0.69803923)
+
+[sub_resource type="SphereMesh" id="SphereMesh_u8psl"]
+material = SubResource("StandardMaterial3D_3qsuv")
+radius = 0.2
+height = 0.4
+
+[node name="Spell" type="Area3D" unique_id=1314548744]
+script = ExtResource("1_3qsuv")
+spell_name = "Stun"
+speed = 22.0
+lifetime = 5.0
+damage = 5
+cooldown = 0.8
+cast_animation = "Ranged_Magic_Spellcasting"
+stun_duration = 2.0
+effect_color = Color(0.4, 0.69803923, 1, 1)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=747171838]
+shape = SubResource("SphereShape3D_liwtx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1198384553]
+mesh = SubResource("SphereMesh_u8psl")

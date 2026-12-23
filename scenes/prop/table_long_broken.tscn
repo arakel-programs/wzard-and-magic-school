@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dti7ivuedc5ru"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_5l17g"]
+[ext_resource type="PackedScene" uid="uid://dwtfonc7b3xxi" path="res://models/prop/table_long_broken.gltf" id="2_ephsx"]
+
+[node name="TableLongBroken" type="Node3D" unique_id=759269233]
+script = ExtResource("1_5l17g")
+
+[node name="table_long_broken2" type="Node3D" parent="." unique_id=732979808 instance=ExtResource("2_ephsx")]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cg2gksaivlow3"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_p7b5i"]
+[ext_resource type="PackedScene" uid="uid://bk6lsgufay0no" path="res://models/prop/plate_food_B.gltf" id="2_yw0bd"]
+
+[node name="PlateFoodB" type="Node3D" unique_id=1479012211]
+script = ExtResource("1_p7b5i")
+
+[node name="plate_food_B2" type="Node3D" parent="." unique_id=1082407097 instance=ExtResource("2_yw0bd")]

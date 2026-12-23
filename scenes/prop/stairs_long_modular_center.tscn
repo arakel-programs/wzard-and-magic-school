@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b7gvtvjdnk7ok"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_xrchq"]
+[ext_resource type="PackedScene" uid="uid://dbkgcm4i20pee" path="res://models/prop/stairs_long_modular_center.gltf" id="2_5if15"]
+
+[node name="StairsLongModularCenter" type="Node3D" unique_id=1527055256]
+script = ExtResource("1_xrchq")
+collision = 1
+
+[node name="stairs_long_modular_center2" type="Node3D" parent="." unique_id=932891376 instance=ExtResource("2_5if15")]

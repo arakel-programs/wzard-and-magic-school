@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://hep1dkgn7a3t"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_ro8cr"]
+[ext_resource type="PackedScene" uid="uid://buhn187dt3u0l" path="res://models/prop/wall_sloped.gltf" id="2_vgk7n"]
+
+[node name="WallSloped" type="Node3D" unique_id=1147638813]
+script = ExtResource("1_ro8cr")
+
+[node name="wall_sloped2" type="Node3D" parent="." unique_id=1409823866 instance=ExtResource("2_vgk7n")]

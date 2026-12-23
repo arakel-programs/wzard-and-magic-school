@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bdnpag7ms1dbm"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_n1ky5"]
+[ext_resource type="PackedScene" uid="uid://dctwdf0dlhdm8" path="res://models/prop/ceiling_tile.gltf" id="2_g5bif"]
+
+[node name="CeilingTile" type="Node3D" unique_id=1549649225]
+script = ExtResource("1_n1ky5")
+
+[node name="ceiling_tile2" type="Node3D" parent="." unique_id=535337216 instance=ExtResource("2_g5bif")]

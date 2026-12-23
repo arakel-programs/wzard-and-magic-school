@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dcwvxp3qbyjul"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_4qud6"]
+[ext_resource type="PackedScene" uid="uid://b78lyfb33w54x" path="res://models/prop/stairs_wall_left.gltf" id="2_a4a2f"]
+
+[node name="StairsWallLeft" type="Node3D" unique_id=724470962]
+script = ExtResource("1_4qud6")
+collision = 1
+
+[node name="stairs_wall_left2" type="Node3D" parent="." unique_id=1408981383 instance=ExtResource("2_a4a2f")]

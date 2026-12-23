@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cjdpiwtf137i5"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_8akpj"]
+[ext_resource type="PackedScene" uid="uid://gb1fkd6g4ard" path="res://models/prop/wall_archedwindow_open.gltf" id="2_fktp0"]
+
+[node name="WallArchedwindowOpen" type="Node3D" unique_id=1260289098]
+script = ExtResource("1_8akpj")
+collision = 1
+
+[node name="wall_archedwindow_open2" type="Node3D" parent="." unique_id=1036597030 instance=ExtResource("2_fktp0")]

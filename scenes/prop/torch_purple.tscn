@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://3wih68vyh767"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_e7unc"]
+[ext_resource type="Script" uid="uid://b461qkqrykc15" path="res://scripts/torch_light.gd" id="2_8naef"]
+[ext_resource type="PackedScene" uid="uid://cd81grald4ldv" path="res://models/prop/candle_lit.gltf" id="3_e7unc"]
+
+[node name="Torch" type="Node3D" unique_id=95211310]
+script = ExtResource("1_e7unc")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1508429385]
+light_color = Color(0.5019608, 0.4, 1, 1)
+light_energy = 1.5
+omni_range = 8.0
+script = ExtResource("2_8naef")
+
+[node name="candle_lit2" parent="." unique_id=611574516 instance=ExtResource("3_e7unc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.83493453, 0)

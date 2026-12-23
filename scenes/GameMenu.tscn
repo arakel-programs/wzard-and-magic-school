@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://blnhqpdifnn6d"]
+
+[ext_resource type="Script" uid="uid://brag3p7r6a5e3" path="res://scripts/game_menu.gd" id="1_hoxy2"]
+
+[node name="GameMenu" type="CanvasLayer" unique_id=618949500]
+layer = 10
+script = ExtResource("1_hoxy2")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=842091208]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1646503322]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center" unique_id=1106364647]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Center/VBox" unique_id=983511201]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Center/VBox" unique_id=1142625769]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+text = "Resume"
+
+[node name="RestartButton" type="Button" parent="Center/VBox" unique_id=1365834671]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+text = "Restart"
+
+[node name="QuitToMenuButton" type="Button" parent="Center/VBox" unique_id=1404705575]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+text = "Main Menu"
+
+[node name="MusicSlider" type="HSlider" parent="Center/VBox" unique_id=1777691744]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/VBox/MusicSlider" unique_id=1629075205]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Music"
+
+[node name="SfxSlider" type="HSlider" parent="Center/VBox" unique_id=1863293886]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Center/VBox/SfxSlider" unique_id=624595452]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Effects"

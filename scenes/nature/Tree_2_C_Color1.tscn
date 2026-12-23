@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c3dmm6qeu4e2r"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_b5fd1"]
+[ext_resource type="PackedScene" uid="uid://d4lcl6dcobhd5" path="res://models/nature/Tree_2_C_Color1.gltf" id="2_tvniw"]
+
+[node name="Tree2CColor1" type="Node3D" unique_id=417274318]
+script = ExtResource("1_b5fd1")
+
+[node name="Tree_2_C_Color12" type="Node3D" parent="." unique_id=364238322 instance=ExtResource("2_tvniw")]

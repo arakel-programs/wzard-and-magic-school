@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://da23ys8wcx0el"]
+
+[ext_resource type="Script" uid="uid://djamblf63lpub" path="res://scripts/pickup.gd" id="1_pg2rt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7cqbe"]
+radius = 1.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gyxxy"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_4m06l"]
+material = SubResource("StandardMaterial3D_gyxxy")
+
+[node name="Pickup" type="Area3D" unique_id=1666528370]
+script = ExtResource("1_pg2rt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=437981738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("SphereShape3D_7cqbe")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=829577141]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0.8, 0)
+mesh = SubResource("SphereMesh_4m06l")

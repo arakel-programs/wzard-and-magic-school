@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bbqyq8pynvg4g"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_4ccim"]
+[ext_resource type="PackedScene" uid="uid://pp8g3b5ies1w" path="res://models/prop/wall_crossing.gltf" id="2_8vgkx"]
+
+[node name="WallCrossing" type="Node3D" unique_id=1408625528]
+script = ExtResource("1_4ccim")
+
+[node name="wall_crossing2" type="Node3D" parent="." unique_id=736966523 instance=ExtResource("2_8vgkx")]

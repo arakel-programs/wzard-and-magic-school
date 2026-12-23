@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dty0tr21j3388"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_8lx2o"]
+[ext_resource type="PackedScene" uid="uid://cpggqmpb6hdy4" path="res://models/prop/rubble_half.gltf" id="2_0ftng"]
+
+[node name="RubbleHalf" type="Node3D" unique_id=1801688732]
+script = ExtResource("1_8lx2o")
+
+[node name="rubble_half2" type="Node3D" parent="." unique_id=1013009288 instance=ExtResource("2_0ftng")]

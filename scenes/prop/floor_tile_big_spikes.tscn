@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c4jr4cxkksf8n"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_fssrg"]
+[ext_resource type="PackedScene" uid="uid://c41gdttnofvtg" path="res://models/prop/floor_tile_big_spikes.gltf" id="2_o7cv3"]
+
+[node name="FloorTileBigSpikes" type="Node3D" unique_id=680899130]
+script = ExtResource("1_fssrg")
+
+[node name="floor_tile_big_spikes2" type="Node3D" parent="." unique_id=13497261 instance=ExtResource("2_o7cv3")]

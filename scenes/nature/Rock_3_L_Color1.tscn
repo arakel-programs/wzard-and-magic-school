@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bnwfdpmx88gq4"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_6083h"]
+[ext_resource type="PackedScene" uid="uid://bfdccxr8ftvop" path="res://models/nature/Rock_3_L_Color1.gltf" id="2_thv8x"]
+
+[node name="Rock3LColor1" type="Node3D" unique_id=985162822]
+script = ExtResource("1_6083h")
+
+[node name="Rock_3_L_Color12" type="Node3D" parent="." unique_id=1323844370 instance=ExtResource("2_thv8x")]

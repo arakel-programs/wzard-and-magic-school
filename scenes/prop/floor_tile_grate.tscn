@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c4pyhgm4hkkbb"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_6xger"]
+[ext_resource type="PackedScene" uid="uid://v2cohq0f0hk" path="res://models/prop/floor_tile_grate.gltf" id="2_mxxbn"]
+
+[node name="FloorTileGrate" type="Node3D" unique_id=1896282123]
+script = ExtResource("1_6xger")
+
+[node name="floor_tile_grate2" type="Node3D" parent="." unique_id=1589733609 instance=ExtResource("2_mxxbn")]

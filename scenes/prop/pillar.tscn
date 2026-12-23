@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dqci4kuvg0qvm"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_jc7i6"]
+[ext_resource type="PackedScene" uid="uid://dowexj2ldxnm5" path="res://models/prop/pillar.gltf" id="2_klojm"]
+
+[node name="Pillar" type="Node3D" unique_id=1469164827]
+script = ExtResource("1_jc7i6")
+
+[node name="pillar2" type="Node3D" parent="." unique_id=324906533 instance=ExtResource("2_klojm")]

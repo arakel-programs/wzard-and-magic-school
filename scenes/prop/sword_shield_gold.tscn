@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://uhnnrle5cohb"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_n6pli"]
+[ext_resource type="PackedScene" uid="uid://b3cg3hbway2ux" path="res://models/prop/sword_shield_gold.gltf" id="2_ur4k5"]
+
+[node name="SwordShieldGold" type="Node3D" unique_id=703303258]
+script = ExtResource("1_n6pli")
+
+[node name="sword_shield_gold2" type="Node3D" parent="." unique_id=873141085 instance=ExtResource("2_ur4k5")]

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cw404yiof7r0s"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_flbne"]
+[ext_resource type="PackedScene" uid="uid://dh3fjkiofwfie" path="res://models/prop/wall_doorway_Tsplit.gltf" id="2_7eek6"]
+
+[node name="WallDoorwayTsplit" type="Node3D" unique_id=338195903]
+script = ExtResource("1_flbne")
+
+[node name="wall_doorway_Tsplit2" type="Node3D" parent="." unique_id=1256403974 instance=ExtResource("2_7eek6")]

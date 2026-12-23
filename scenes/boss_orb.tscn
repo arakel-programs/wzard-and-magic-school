@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cydqakpeurx8b"]
+
+[ext_resource type="Script" uid="uid://y0nthto2qnhi" path="res://scripts/boss_orb.gd" id="1_ydg3s"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_o4utr"]
+radius = 0.4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xj88c"]
+albedo_color = Color(0.44313726, 0.09019608, 1, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_jptes"]
+material = SubResource("StandardMaterial3D_xj88c")
+radius = 0.4
+height = 0.8
+
+[node name="BossOrb" type="Area3D" unique_id=761469049]
+script = ExtResource("1_ydg3s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=531919192]
+shape = SubResource("SphereShape3D_o4utr")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1445922196]
+mesh = SubResource("SphereMesh_jptes")

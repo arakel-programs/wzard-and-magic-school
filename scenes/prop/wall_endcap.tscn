@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cknyg32rpd755"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_bw5nn"]
+[ext_resource type="PackedScene" uid="uid://ywnri336hefw" path="res://models/prop/wall_endcap.gltf" id="2_p0p1w"]
+
+[node name="WallEndcap" type="Node3D" unique_id=1622716327]
+script = ExtResource("1_bw5nn")
+
+[node name="wall_endcap2" type="Node3D" parent="." unique_id=1071294156 instance=ExtResource("2_p0p1w")]

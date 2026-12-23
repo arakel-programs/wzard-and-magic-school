@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cfe24pn0x52sw"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_1t0h7"]
+[ext_resource type="PackedScene" uid="uid://bmswcvdadlq28" path="res://models/prop/chair.gltf" id="2_rf328"]
+
+[node name="Chair" type="Node3D" unique_id=1784443730]
+script = ExtResource("1_1t0h7")
+
+[node name="chair2" type="Node3D" parent="." unique_id=826030643 instance=ExtResource("2_rf328")]

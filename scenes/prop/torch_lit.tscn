@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b8urjufbuomfo"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_82foj"]
+[ext_resource type="PackedScene" uid="uid://gihrnr4bvrhv" path="res://models/prop/torch_lit.gltf" id="2_7j0fa"]
+
+[node name="TorchLit" type="Node3D" unique_id=1395234045]
+script = ExtResource("1_82foj")
+collision = 2
+
+[node name="torch_lit2" type="Node3D" parent="." unique_id=1892100918 instance=ExtResource("2_7j0fa")]

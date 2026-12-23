@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c1aqwdbr4tsxf"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_623p5"]
+[ext_resource type="PackedScene" uid="uid://ccafhwfbvpjg3" path="res://models/prop/box_large.gltf" id="2_hx2a3"]
+
+[node name="BoxLarge" type="Node3D" unique_id=535700204]
+script = ExtResource("1_623p5")
+
+[node name="box_large2" type="Node3D" parent="." unique_id=1478521376 instance=ExtResource("2_hx2a3")]

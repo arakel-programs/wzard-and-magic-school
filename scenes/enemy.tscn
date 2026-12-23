@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://cxqqspuxj7dg8"]
+
+[ext_resource type="Script" uid="uid://c7qq4et7mjrw2" path="res://scripts/enemy.gd" id="1_7p1mj"]
+[ext_resource type="PackedScene" uid="uid://0crq8jwii187" path="res://scenes/skeleton_minion.tscn" id="2_md0e3"]
+[ext_resource type="Script" uid="uid://dvo5gd40cn0lc" path="res://scripts/character_animetor.gd" id="3_4ra3w"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7p1mj"]
+
+[node name="Enemy" type="CharacterBody3D" unique_id=262513256]
+script = ExtResource("1_7p1mj")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=312159015]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_7p1mj")
+
+[node name="Model" type="Node3D" parent="." unique_id=325409719]
+
+[node name="Skeleton_Minion" parent="Model" unique_id=1717778930 instance=ExtResource("2_md0e3")]
+transform = Transform3D(-0.85, 0, -7.430936e-08, 0, 0.85, 0, 7.430936e-08, 0, -0.85, 0, 0, 0)
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1362537520]
+
+[node name="Animator" type="Node" parent="." unique_id=1530429840]
+script = ExtResource("3_4ra3w")
+idle_anim = "Skeletons_Idle"
+walk_anim = "Skeletons_Walking"
+run_anim = "Running_A"
+jump_anim = "Jump_Full_Short"
+cast_anim = "Throw"
+hurt_anim = "Hit_A"
+death_anim = "Skeletons_Death"
+cast_lock = 0.35
+attack_anim = "Melee_1H_Attack_Chop"

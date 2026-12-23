@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dl5tar5ha2yg6"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_ft0qq"]
+[ext_resource type="PackedScene" uid="uid://bnsq7ip6rbjky" path="res://models/prop/trunk_small_C.gltf" id="2_tkaxd"]
+
+[node name="TrunkSmallC" type="Node3D" unique_id=842198414]
+script = ExtResource("1_ft0qq")
+
+[node name="trunk_small_C2" type="Node3D" parent="." unique_id=763388636 instance=ExtResource("2_tkaxd")]

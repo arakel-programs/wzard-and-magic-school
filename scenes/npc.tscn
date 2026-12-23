@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bpjojtmetc6ta"]
+
+[ext_resource type="Script" uid="uid://jdnv2v54aanh" path="res://scripts/npc.gd" id="1_abqhh"]
+[ext_resource type="PackedScene" uid="uid://vouy872cmj7" path="res://scenes/rogue.tscn" id="2_abqhh"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7n8xq"]
+radius = 2.5
+
+[node name="NPC" type="Area3D" unique_id=994017284]
+script = ExtResource("1_abqhh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2146904084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("SphereShape3D_7n8xq")
+
+[node name="Model" type="Node3D" parent="." unique_id=34699163]
+
+[node name="Rogue2" parent="Model" unique_id=1052531618 instance=ExtResource("2_abqhh")]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0, 0)

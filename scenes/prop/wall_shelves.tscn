@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bwh0axhcwuyc1"]
+
+[ext_resource type="Script" uid="uid://bwjfb5wuqqvha" path="res://scripts/prop.gd" id="1_bakac"]
+[ext_resource type="PackedScene" uid="uid://byiiip6ine4b2" path="res://models/prop/wall_shelves.gltf" id="2_g3oim"]
+
+[node name="WallShelves" type="Node3D" unique_id=1949866859]
+script = ExtResource("1_bakac")
+
+[node name="wall_shelves2" type="Node3D" parent="." unique_id=991956789 instance=ExtResource("2_g3oim")]

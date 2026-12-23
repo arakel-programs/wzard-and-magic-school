@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://badrpb8hustev"]
+
+[ext_resource type="Script" uid="uid://c2gsw6m34t8h2" path="res://scripts/door.gd" id="1_hpvv5"]
+[ext_resource type="Texture2D" uid="uid://dq0o7fcr5a2fu" path="res://texture/wood_sitting/WoodSiding_Color.jpg" id="2_18pbm"]
+[ext_resource type="Texture2D" uid="uid://yfj5gcu1xnu" path="res://texture/wood_sitting/WoodSiding_AmbientOcclusion.jpg" id="3_q5w8r"]
+[ext_resource type="Texture2D" uid="uid://dsdhg8tg1w3c7" path="res://texture/wood_sitting/WoodSiding_NormalGL.jpg" id="4_t58dd"]
+[ext_resource type="Texture2D" uid="uid://ctpe7k0iv50eg" path="res://texture/wood_sitting/WoodSiding_Roughness.jpg" id="5_ju5n0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uvdjg"]
+size = Vector3(3.00354, 2.98909, 0.39723206)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kgbum"]
+albedo_texture = ExtResource("2_18pbm")
+roughness_texture = ExtResource("5_ju5n0")
+normal_enabled = true
+normal_texture = ExtResource("4_t58dd")
+ao_enabled = true
+ao_texture = ExtResource("3_q5w8r")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_83dcw"]
+material = SubResource("StandardMaterial3D_kgbum")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_la1wf"]
+
+[node name="Door" type="Area3D" unique_id=1189115634]
+script = ExtResource("1_hpvv5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1097399210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004211426, 1.5007858, 0.0011825562)
+shape = SubResource("BoxShape3D_uvdjg")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=960442394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Body" unique_id=270709515]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 0.4, 0, 0, 0)
+mesh = SubResource("BoxMesh_83dcw")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=714960214]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 0.4, 0, 0, 0)
+shape = SubResource("BoxShape3D_la1wf")
