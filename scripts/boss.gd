@@ -240,6 +240,7 @@ func _die() -> void:
 	Fx.burst(global_position + Vector3.UP * 2.0, Color(1.0, 0.5, 0.4), 90, 7.0)
 	set_deferred("collision_layer", 0)  # spells and the player no longer touch the body
 	died.emit()
+	SaveGame.mark_removed(self)
 	defeated.emit()
 	if is_instance_valid(player):
 		player.show_message("The Guardian is defeated! You win!")

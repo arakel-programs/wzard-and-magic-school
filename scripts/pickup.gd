@@ -116,4 +116,6 @@ func interact(player: Node) -> void:
 			Audio.play("spell_unlock")
 			player.show_message("New spell: " + display_name)
 	player.notify_pickup()
+	SaveGame.mark_removed(self)
+	SaveGame.autosave()
 	queue_free()

@@ -48,6 +48,7 @@
 [ext_resource type="PackedScene" uid="uid://bhr7kembqr42x" path="res://models/items/Book_7.gltf" id="33_cobve"]
 [ext_resource type="PackedScene" uid="uid://7scj8hmegyt0" path="res://models/items/Necklace3.fbx" id="33_hq6as"]
 [ext_resource type="PackedScene" uid="uid://c2l0jxo8ra78k" path="res://models/prop/bottle_A_brown.gltf" id="33_kxyth"]
+[ext_resource type="PackedScene" uid="uid://cydqakpeurx8b" path="res://scenes/boss_orb.tscn" id="34_in2eo"]
 [ext_resource type="PackedScene" uid="uid://d31w4lvnuv5ix" path="res://models/items/Snowflake1.fbx" id="36_cmqll"]
 [ext_resource type="PackedScene" uid="uid://driny4kr6wahx" path="res://scenes/prop/box_stacked.tscn" id="50_pb578"]
 [ext_resource type="PackedScene" uid="uid://dlng27kq7cv0i" path="res://scenes/prop/barrel_large_decorated.tscn" id="51_vshs7"]
@@ -1252,45 +1253,69 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -16.
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.795919, -1.1920929e-07, 11.128193)
 
 [node name="Enemy (first)" parent="." unique_id=262513256 instance=ExtResource("4_rarhs")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 0.1, -3)
+transform = Transform3D(-3.934025e-08, 0, -0.9, 0, 0.9, 0, 0.9, 0, -3.934025e-08, -17, 0.1, -3)
+max_health = 12
+move_speed = 6.0
+tint = Color(1, 0.9490196, 0.69803923, 1)
+attack_damage = 6
+attack_cooldown = 0.7
+attack_windup = 0.25
 
 [node name="Enemy (second)" parent="." unique_id=948238439 instance=ExtResource("4_rarhs")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -17, 0.1, 3)
+transform = Transform3D(-3.934025e-08, 0, -0.9, 0, 0.9, 0, 0.9, 0, -3.934025e-08, -17, 0.1, 3)
+max_health = 12
+move_speed = 6.0
+tint = Color(1, 0.9490196, 0.69803923, 1)
+attack_damage = 6
+attack_cooldown = 0.7
+attack_windup = 0.25
 
 [node name="Enemy (third)" parent="." unique_id=98862430 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 25.5, 0.1, -3)
 
 [node name="Enemy (fourth)" parent="." unique_id=807540131 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 30, 0.1, -3)
+max_health = 20
+ranged = true
+orb_scene = ExtResource("34_in2eo")
 
 [node name="Enemy (fifth)" parent="." unique_id=1653948632 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 28, 0.1, 4)
 
 [node name="Enemy (sixth)" parent="." unique_id=1487801789 instance=ExtResource("4_rarhs")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 25, 0.1, -16)
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 25, 0.1, -16)
+max_health = 50
+armored = true
 
 [node name="Enemy (seventh)" parent="." unique_id=1399760018 instance=ExtResource("4_rarhs")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 31, 0.1, -16)
+transform = Transform3D(-1.5, 0, -2.2649371e-07, 0, 1.5, 0, 2.2649371e-07, 0, -1.5, 31, 0.1, -16)
+max_health = 50
+armored = true
 
 [node name="Enemy (quest first)" parent="." unique_id=466908924 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -17, 0.1, 11)
 quest_tag = "catacomb_skeleton"
+dormant = true
 
 [node name="Enemy (quest second)" parent="." unique_id=1655818551 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -13.849444, 0.1, 11)
 quest_tag = "catacomb_skeleton"
+dormant = true
 
 [node name="Enemy (quest third)" parent="." unique_id=1565095265 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -17, 0.1, 13.689697)
 quest_tag = "catacomb_skeleton"
+dormant = true
 
 [node name="Enemy (quest fourth)" parent="." unique_id=2026207650 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11, 0.1, 12.770617)
 quest_tag = "catacomb_skeleton"
+dormant = true
 
 [node name="Enemy (quest fifth)" parent="." unique_id=1761594489 instance=ExtResource("4_rarhs")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -14, 0.1, 15.326599)
 quest_tag = "catacomb_skeleton"
+dormant = true
 
 [node name="Player" parent="." unique_id=1004796886 instance=ExtResource("1_elqb8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 4)
@@ -1465,22 +1490,6 @@ tint = Color(0.5372549, 0.74509805, 1, 1)
 
 [node name="Boss" parent="." unique_id=862686968 instance=ExtResource("9_wp0k4")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.1, -17)
-max_health = null
-move_speed = null
-detect_range = null
-turn_speed = null
-repath_interval = null
-melee_range = null
-melee_damage = null
-melee_cooldown = null
-melee_windup = null
-orb_damage = null
-orb_cooldown = null
-shield_damage_multiplier = null
-vulnerable_time = null
-stagger_time = null
-engage_pause = null
-death_delay = null
 
 [node name="GameMenu" parent="." unique_id=618949500 instance=ExtResource("10_lhr70")]
 

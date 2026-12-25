@@ -8,11 +8,15 @@ extends CanvasLayer
 @onready var resume_button: Button = $Center/VBox/ResumeButton
 @onready var restart_button: Button = $Center/VBox/RestartButton
 @onready var menu_button: Button = $Center/VBox/QuitToMenuButton
+# Optional: a Button named SaveButton in the VBox adds a manual "Save Game" to the pause menu
+@onready var save_button: Button = get_node_or_null("Center/VBox/SaveButton")
 # Optional volume sliders (the menu works without them)
 @onready var music_slider: HSlider = get_node_or_null("Center/VBox/MusicSlider")
 @onready var sfx_slider: HSlider = get_node_or_null("Center/VBox/SfxSlider")
 
+var options_button: Button
 var _finished := false
+var _victory := false
 
 
 func _ready() -> void:
@@ -22,6 +26,15 @@ func _ready() -> void:
 	resume_button.pressed.connect(_resume)
 	restart_button.pressed.connect(_restart)
 	menu_button.pressed.connect(_to_main_menu)
+	# The Options button is created here, so the scene needs no extra node
+	options_button = get_node_or_null("Center/VBox/OptionsButton") as Button
+	if options_button == null:
+		options_button = Settings.make_menu_button("Options", resume_button)
+		resume_button.get_parent().add_child(options_button)
+		resume_button.get_parent().move_child(options_button, restart_button.get_index())
+	options_button.pressed.connect(_open_options)
+	if save_button:
+		save_button.pressed.connect(_manual_save)
 
 	if music_slider:
 		_setup_slider(music_slider, "Music")
@@ -40,6 +53,9 @@ func _ready() -> void:
 	if boss:
 		boss.engaged.connect(_on_boss_engaged)
 		boss.defeated.connect(_on_boss_defeated)
+
+	# Everything exists now: restore the save (if the player chose Continue) and enable autosaves
+	SaveGame.on_level_started()
 
 
 func _setup_slider(slider: HSlider, bus_name: String) -> void:
@@ -62,6 +78,10 @@ func _unhandled_input(event: InputEvent) -> void:
 func _open(title_text: String, can_resume: bool) -> void:
 	title.text = title_text
 	resume_button.visible = can_resume
+	options_button.visible = can_resume
+	if save_button:
+		save_button.visible = can_resume
+	restart_button.text = "Load Last Save" if (SaveGame.has_save() and not _victory) else "Restart"
 	visible = true
 	get_tree().paused = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -78,14 +98,31 @@ func _resume() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 
+func _open_options() -> void:
+	Audio.play("ui_click")
+	Settings.open_options(self, $Center, options_button)
+
+
+func _manual_save() -> void:
+	Audio.play("ui_click")
+	var player := get_tree().get_first_node_in_group("player")
+	if SaveGame.save() and player:
+		player.show_message("Game saved", 2.0)
+
+
 func _restart() -> void:
 	Audio.play("ui_click")
+	if _victory:
+		SaveGame.new_game()  # after winning, start over from the beginning
+	else:
+		SaveGame.restart_level()  # otherwise: back to the last save
 	get_tree().paused = false
 	get_tree().reload_current_scene()
 
 
 func _to_main_menu() -> void:
 	Audio.play("ui_click")
+	SaveGame.leave_level()
 	get_tree().paused = false
 	get_tree().change_scene_to_file(main_menu_scene)
 
@@ -106,6 +143,7 @@ func _on_boss_defeated() -> void:
 	if _finished:
 		return  # the player already died
 	_finished = true
+	_victory = true
 	Audio.play_music("victory")
 	# Give the player a moment to see the victory message first
 	await get_tree().create_timer(2.5).timeout

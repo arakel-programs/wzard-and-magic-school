@@ -10,7 +10,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yqorp")
-game_scene = null
 
 [node name="Background" type="ColorRect" parent="." unique_id=1294294027]
 layout_mode = 1
@@ -38,11 +37,17 @@ theme_override_font_sizes/font_size = 48
 text = "Wizard and Magic School"
 horizontal_alignment = 1
 
-[node name="PlayButton" type="Button" parent="Center/VBox" unique_id=58437531]
+[node name="ContinueButton" type="Button" parent="Center/VBox" unique_id=58437531]
 custom_minimum_size = Vector2(260, 50)
 layout_mode = 2
 theme_override_constants/h_separation = 16
-text = "Play"
+text = "Continue"
+
+[node name="PlayButton" type="Button" parent="Center/VBox" unique_id=650291055]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+theme_override_constants/h_separation = 16
+text = "New Game"
 
 [node name="QuitButton" type="Button" parent="Center/VBox" unique_id=329908988]
 custom_minimum_size = Vector2(260, 50)

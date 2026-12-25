@@ -89,7 +89,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		_switch_spell(-1)
 
 	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		_rotate_camera(event.relative * mouse_sensitivity)
+		_rotate_camera(event.relative * Settings.get_mouse_sensitivity())
 
 
 func _physics_process(delta: float) -> void:
@@ -103,7 +103,7 @@ func _physics_process(delta: float) -> void:
 		return
 
 	var look := Input.get_vector("look_left", "look_right", "look_up", "look_down")
-	_rotate_camera(look * stick_sensitivity * delta)
+	_rotate_camera(look * Settings.get_stick_sensitivity() * delta)
 
 	# Dodge roll in progress: fixed direction and speed, no other control
 	_roll_cooldown_left -= delta
@@ -156,7 +156,7 @@ func _physics_process(delta: float) -> void:
 func _rotate_camera(amount: Vector2) -> void:
 	camera_pivot.rotation.y -= amount.x
 	camera_pivot.rotation.x = clamp(
-		camera_pivot.rotation.x - amount.y,
+		camera_pivot.rotation.x - amount.y * Settings.y_sign(),
 		deg_to_rad(-35.0),
 		deg_to_rad(30.0)
 	)
@@ -310,3 +310,48 @@ func _start_roll(direction: Vector3) -> void:
 	Fx.dust(global_position)
 	Audio.play("roll")
 	roll_started.emit()
+
+
+# ---------- Saving ----------
+
+func get_save_data() -> Dictionary:
+	var spell_paths: Array = []
+	for scene in _spells:
+		spell_paths.append(scene.resource_path)
+	return {
+		"position": [global_position.x, global_position.y, global_position.z],
+		"yaw": camera_pivot.rotation.y,
+		"health": health,
+		"max_health": max_health,
+		"items": _items,
+		"spells": spell_paths,
+		"spell_index": _spell_index,
+	}
+
+
+func apply_save_data(data: Dictionary) -> void:
+	var pos: Array = data.get("position", [])
+	if pos.size() == 3:
+		global_position = Vector3(pos[0], pos[1], pos[2])
+		velocity = Vector3.ZERO
+	camera_pivot.rotation.y = float(data.get("yaw", camera_pivot.rotation.y))
+
+	max_health = int(data.get("max_health", max_health))
+	health = clampi(int(data.get("health", max_health)), 1, max_health)
+	health_changed.emit(health, max_health)
+
+	_items.assign(data.get("items", []))
+
+	var paths: Array = data.get("spells", [])
+	if not paths.is_empty():
+		_spells.clear()
+		_spell_names.clear()
+		for path in paths:
+			if ResourceLoader.exists(path):
+				var scene := load(path) as PackedScene
+				_spells.append(scene)
+				var sample := scene.instantiate()
+				_spell_names.append(sample.spell_name)
+				sample.free()
+	_spell_index = clampi(int(data.get("spell_index", 0)), 0, maxi(_spells.size() - 1, 0))
+	spell_changed.emit(get_spell_name())

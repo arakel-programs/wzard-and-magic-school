@@ -145,3 +145,22 @@ func get_hud_text() -> String:
 		objective = objective.replace("{n}", str(get_progress(id))).replace("{total}", str(quest["count"]))
 		blocks.append("Quest: %s\n%s" % [quest["title"], objective])
 	return "\n\n".join(blocks)
+
+
+# ---------- Saving ----------
+
+func get_save_data() -> Dictionary:
+	return {"states": _states, "progress": _progress}
+
+
+func load_save_data(data: Dictionary) -> void:
+	_states.clear()
+	_progress.clear()
+	var saved_states: Dictionary = data.get("states", {})
+	for id in saved_states:
+		if QUESTS.has(id):
+			_states[id] = int(saved_states[id])
+	var saved_progress: Dictionary = data.get("progress", {})
+	for id in saved_progress:
+		_progress[id] = int(saved_progress[id])
+	changed.emit()

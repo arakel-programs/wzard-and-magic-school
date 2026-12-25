@@ -10,8 +10,11 @@ config_version=5
 
 [application]
 
-config/name="Wizard and Magic School"
+config/name="WizardSchool"
+config/version="0.1.0"
 run/main_scene="uid://dvshk37kdhd57"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="WizardSchool"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 
@@ -20,6 +23,13 @@ config/icon="res://icon.svg"
 Audio="*uid://ymb0exrqrsb4"
 Quests="*uid://b30j676llsgsl"
 Fx="*uid://drq7jv48u01va"
+SaveGame="*uid://bc5lmncsxyhh7"
+Settings="*uid://bs563ta30lxgl"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [input]
 

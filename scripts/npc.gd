@@ -7,6 +7,9 @@ extends Area3D
 @export var idle_animation := "Rig_Medium_General/Idle_B"
 @export var message_time := 6.0
 @export var turn_to_player := true
+## Rotation added when turning toward the player. KayKit models face +Z, so 180 is right for them.
+## If the NPC turns its back to you, try 0. If it faces sideways, try 90 or -90.
+@export var facing_offset_degrees := 180.0
 ## Multiplies the model's colors so several NPCs sharing one model look different
 @export var tint := Color.WHITE
 
@@ -38,7 +41,10 @@ func get_prompt() -> String:
 func interact(player: Node) -> void:
 	if turn_to_player:
 		var to_player: Vector3 = player.global_position - global_position
-		rotation.y = atan2(-to_player.x, -to_player.z)
+		var from := rotation.y
+		var target := atan2(-to_player.x, -to_player.z) + deg_to_rad(facing_offset_degrees)
+		create_tween().tween_method(
+			func(t: float) -> void: rotation.y = lerp_angle(from, target, t), 0.0, 1.0, 0.3)
 
 	var state := Quests.get_state(quest_id)
 	if state == Quests.State.UNKNOWN:

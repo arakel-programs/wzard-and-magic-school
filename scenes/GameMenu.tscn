@@ -36,6 +36,11 @@ custom_minimum_size = Vector2(260, 50)
 layout_mode = 2
 text = "Resume"
 
+[node name="SaveButton" type="Button" parent="Center/VBox" unique_id=1133030204]
+custom_minimum_size = Vector2(260, 50)
+layout_mode = 2
+text = "Save Game"
+
 [node name="RestartButton" type="Button" parent="Center/VBox" unique_id=1365834671]
 custom_minimum_size = Vector2(260, 50)
 layout_mode = 2
@@ -45,23 +50,3 @@ text = "Restart"
 custom_minimum_size = Vector2(260, 50)
 layout_mode = 2
 text = "Main Menu"
-
-[node name="MusicSlider" type="HSlider" parent="Center/VBox" unique_id=1777691744]
-custom_minimum_size = Vector2(260, 50)
-layout_mode = 2
-
-[node name="Label" type="Label" parent="Center/VBox/MusicSlider" unique_id=1629075205]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-text = "Music"
-
-[node name="SfxSlider" type="HSlider" parent="Center/VBox" unique_id=1863293886]
-custom_minimum_size = Vector2(260, 50)
-layout_mode = 2
-
-[node name="Label" type="Label" parent="Center/VBox/SfxSlider" unique_id=624595452]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-text = "Effects"

@@ -21,9 +21,15 @@ extends Node
 @export var pickup_lock := 0.9
 @export var attack_lock := 0.7
 @export var engaged_lock := 1.5  ## used only if the parent has no engage_pause
+## Tick this on ONE animator to print its full animation list to the Output panel at startup
+@export var print_animations := false
 @export var roll_anim := "Roll"
 @export var attack_anim := "Attack"
 @export var engaged_anim := "Taunt"
+## Dormant enemies: the pose held while lying down, and the animation that plays when they rise
+@export var dormant_anim := ""
+@export var awaken_anim := "Awaken"
+@export var awaken_lock := 2.0  ## used only if the parent has no awaken_time
 @export var roll_lock := 0.5  ## used only if the parent has no roll_duration
 
 var _body: CharacterBody3D
@@ -43,7 +49,7 @@ func _ready() -> void:
 		push_warning("CharacterAnimator: no AnimationPlayer found under '%s'. Add your model first." % _body.name)
 		return
 
-	if OS.is_debug_build():
+	if OS.is_debug_build() and print_animations:
 		print("Animations found on '%s': %s" % [_body.name, _anim.get_animation_list()])
 
 	# Imported animations often do not loop by default
@@ -59,6 +65,8 @@ func _ready() -> void:
 		_body.connect("cast_started", _on_cast_started)
 	if _body.has_signal("pickup_started"):
 		_body.connect("pickup_started", _on_pickup_started)
+	if _body.has_signal("awakened"):
+		_body.connect("awakened", _on_awakened)
 	if _body.has_signal("engaged"):
 		_body.connect("engaged", _on_engaged)
 	if _body.has_signal("attack_started"):
@@ -74,6 +82,13 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if _anim == null or _dead:
 		return
+	# A dormant enemy holds its lying-down pose
+	if "is_dormant" in _body and _body.is_dormant:
+		var pose := _resolve(dormant_anim)
+		if pose != "" and _anim.current_animation != pose:
+			_anim.play(pose, 0.0)
+		return
+
 	if _lock_time > 0.0:
 		_lock_time -= delta
 		return
@@ -114,6 +129,13 @@ func _play_once(anim_name: String, lock: float, speed := 1.0) -> void:
 # The spell can name its own animation; otherwise the default Cast Anim is used
 func _on_cast_started(animation_name: String = "") -> void:
 	_play_once(animation_name if animation_name != "" else cast_anim, cast_lock)
+
+
+func _on_awakened() -> void:
+	var duration := awaken_lock
+	if "awaken_time" in _body:
+		duration = float(_body.get("awaken_time"))
+	_play_once(awaken_anim, duration)
 
 
 func _on_engaged() -> void:
